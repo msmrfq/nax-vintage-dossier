@@ -38,8 +38,18 @@ NUL.mp4
 # --- Generated render output ---
 00-setup/engine/out/*
 !00-setup/engine/out/.keep
+
+# 99-exports/ — generated output. EVERYTHING here is ignored by default,
+# including anything written by future runs (chunk.mp4, synthetic_test_*, new
+# chunk directories, etc.). Only the reviewed reference artifacts below are
+# allowed through, matched by exact name. To publish another artifact, add one
+# `!99-exports/<name>` line; do not weaken the `99-exports/*` line.
 99-exports/*
-!99-exports/.keep
+!99-exports/selftest.jpg
+!99-exports/selftest.mp4
+!99-exports/falklands_final.mp4
+!99-exports/falklands_final_share.mp4
+!99-exports/falklands_muted.mp4
 
 # --- Generated per-project media (render stems, mixes, final cuts) ----------
 # Recursive (**) because stems/mixes are nested (e.g. <project>/mix/stems/).
