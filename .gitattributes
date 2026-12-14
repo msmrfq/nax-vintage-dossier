@@ -1,0 +1,30 @@
+# ---------------------------------------------------------------------------
+# Vintage Dossier PRO — line-ending and binary rules
+#
+# core.autocrlf=true on this Windows host would otherwise check out every
+# text file as CRLF, which breaks the Bash entry points (*.sh) and shebangs
+# on Unix/WSL. Pin LF in the working tree; the repository still normalizes.
+# ---------------------------------------------------------------------------
+
+* text=auto eol=lf
+
+# Windows-native launchers may keep CRLF
+*.ps1   text eol=crlf
+*.bat   text eol=crlf
+*.cmd   text eol=crlf
+
+# Media and binary artifacts — never text-normalize or diff
+*.mp4   binary
+*.mov   binary
+*.wav   binary
+*.mp3   binary
+*.m4a   binary
+*.png   binary
+*.jpg   binary
+*.jpeg  binary
+*.webp  binary
+*.ttf   binary
+*.woff  binary
+*.woff2 binary
+*.db    binary
+*.zip   binary

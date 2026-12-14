@@ -1,0 +1,539 @@
+{
+  "duration": 300.0,
+  "ev": {
+    "L_title": {
+      "kind": "type",
+      "t": 0.5,
+      "cps": 24,
+      "text": "1757"
+    },
+    "L_bengal": {
+      "kind": "type",
+      "t": 4.0,
+      "cps": 26,
+      "text": "BENGAL"
+    },
+    "L_clive": {
+      "kind": "type",
+      "t": 12.0,
+      "cps": 26,
+      "text": "ROBERT CLIVE"
+    },
+    "L_nawab": {
+      "kind": "type",
+      "t": 18.0,
+      "cps": 26,
+      "text": "NAWAB SIRAJ-UD-DAULAH"
+    },
+    "L_mirjafar": {
+      "kind": "type",
+      "t": 30.0,
+      "cps": 26,
+      "text": "MIR JAFAR"
+    },
+    "L_jagatseth": {
+      "kind": "type",
+      "t": 42.0,
+      "cps": 26,
+      "text": "JAGAT SETHS"
+    },
+    "L_french": {
+      "kind": "type",
+      "t": 48.0,
+      "cps": 26,
+      "text": "FRENCH ARTILLERY"
+    },
+    "L_monsoon": {
+      "kind": "type",
+      "t": 60.0,
+      "cps": 26,
+      "text": "MONSOON RAIN"
+    },
+    "L_nawabflees": {
+      "kind": "type",
+      "t": 72.0,
+      "cps": 26,
+      "text": "NAWAB FLEES"
+    },
+    "L_mirjafarnawab": {
+      "kind": "type",
+      "t": 78.0,
+      "cps": 26,
+      "text": "MIR JAFAR NAWAB"
+    },
+    "L_bought": {
+      "kind": "type",
+      "t": 90.0,
+      "cps": 26,
+      "text": "BOUGHT WITH GOLD"
+    },
+    "L_diwani": {
+      "kind": "type",
+      "t": 102.0,
+      "cps": 26,
+      "text": "DIWANI 1765"
+    },
+    "L_allahabad": {
+      "kind": "type",
+      "t": 120.0,
+      "cps": 26,
+      "text": "TREATY OF ALLAHABAD"
+    },
+    "L_shahalam": {
+      "kind": "type",
+      "t": 132.0,
+      "cps": 26,
+      "text": "SHAH ALAM II"
+    },
+    "L_notconquest": {
+      "kind": "type",
+      "t": 138.0,
+      "cps": 26,
+      "text": "NOT A CONQUEST"
+    },
+    "L_transaction": {
+      "kind": "type",
+      "t": 144.0,
+      "cps": 26,
+      "text": "A TRANSACTION"
+    },
+    "L_bloodgold": {
+      "kind": "type",
+      "t": 150.0,
+      "cps": 26,
+      "text": "BLOOD AND GOLD"
+    },
+    "L_date1": {
+      "kind": "type",
+      "t": 72.0,
+      "cps": 26,
+      "text": "23 JUNE 1757"
+    },
+    "L_calcutta": {
+      "kind": "type",
+      "t": 66.0,
+      "cps": 26,
+      "text": "CALCUTTA"
+    },
+    "L_ship1": {
+      "kind": "type",
+      "t": 102.0,
+      "cps": 26,
+      "text": "EAST INDIA COMPANY"
+    },
+    "L_ship2": {
+      "kind": "type",
+      "t": 102.5,
+      "cps": 26,
+      "text": "SHIP OF THE LINE"
+    },
+    "L_ship3": {
+      "kind": "type",
+      "t": 108.0,
+      "cps": 26,
+      "text": "1200 TONS"
+    },
+    "L_cas": {
+      "kind": "type",
+      "t": 134.0,
+      "cps": 26,
+      "text": "CASUALTIES"
+    },
+    "L_cas1": {
+      "kind": "type",
+      "t": 138.0,
+      "cps": 26,
+      "text": "EIC: 22 KILLED"
+    },
+    "L_cas2": {
+      "kind": "type",
+      "t": 140.0,
+      "cps": 26,
+      "text": "NAWAB: 500 DEAD"
+    },
+    "L_cas3": {
+      "kind": "type",
+      "t": 142.0,
+      "cps": 26,
+      "text": "WOUNDED: 200+"
+    },
+    "R_years": {
+      "kind": "roll",
+      "t": 12.0,
+      "t2": 14.0,
+      "from": 1757,
+      "to": 1757
+    },
+    "R_8k": {
+      "kind": "roll",
+      "t": 6.0,
+      "t2": 8.0,
+      "from": 0,
+      "to": 8000
+    },
+    "R_3k": {
+      "kind": "roll",
+      "t": 6.0,
+      "t2": 8.0,
+      "from": 0,
+      "to": 3000
+    },
+    "R_50k": {
+      "kind": "roll",
+      "t": 6.0,
+      "t2": 8.0,
+      "from": 0,
+      "to": 50000
+    },
+    "R_1crore": {
+      "kind": "roll",
+      "t": 42.0,
+      "t2": 44.0,
+      "from": 0,
+      "to": 10000000
+    },
+    "R_22killed": {
+      "kind": "roll",
+      "t": 72.0,
+      "t2": 73.0,
+      "from": 0,
+      "to": 22
+    },
+    "R_500dead": {
+      "kind": "roll",
+      "t": 72.0,
+      "t2": 73.0,
+      "from": 0,
+      "to": 500
+    },
+    "R_diwani": {
+      "kind": "roll",
+      "t": 102.0,
+      "t2": 104.0,
+      "from": 1765,
+      "to": 1765
+    },
+    "R_casualties": {
+      "kind": "roll",
+      "t": 134.0,
+      "t2": 142.0,
+      "from": 0,
+      "to": 907
+    }
+  },
+  "flips": {
+    "month": {
+      "init": "01",
+      "land": "06",
+      "t": 1.2,
+      "spins": 6,
+      "step": 0.05
+    },
+    "day": {
+      "init": "01",
+      "land": "23",
+      "t": 1.8,
+      "spins": 7,
+      "step": 0.05
+    },
+    "year1": {
+      "init": "1",
+      "land": "1",
+      "t": 0.8,
+      "spins": 6,
+      "step": 0.05
+    },
+    "year2": {
+      "init": "7",
+      "land": "7",
+      "t": 1.0,
+      "spins": 7,
+      "step": 0.05
+    },
+    "year3": {
+      "init": "5",
+      "land": "5",
+      "t": 1.2,
+      "spins": 8,
+      "step": 0.05
+    },
+    "year4": {
+      "init": "7",
+      "land": "7",
+      "t": 1.4,
+      "spins": 9,
+      "step": 0.05
+    },
+    "ff": {
+      "t0": 0,
+      "t1": 0
+    }
+  },
+  "sfx": [
+    {
+      "name": "paper",
+      "t": 0.5,
+      "gain": -20
+    },
+    {
+      "name": "flap0",
+      "t": 0.8,
+      "gain": -20
+    },
+    {
+      "name": "flap1",
+      "t": 1.2,
+      "gain": -20
+    },
+    {
+      "name": "flap2",
+      "t": 1.8,
+      "gain": -20
+    },
+    {
+      "name": "pen",
+      "t": 4.0,
+      "gain": -18
+    },
+    {
+      "name": "ink",
+      "t": 4.5,
+      "gain": -18
+    },
+    {
+      "name": "pen",
+      "t": 6.0,
+      "gain": -18
+    },
+    {
+      "name": "paper",
+      "t": 12.0,
+      "gain": -20
+    },
+    {
+      "name": "pen",
+      "t": 12.0,
+      "gain": -18
+    },
+    {
+      "name": "ink",
+      "t": 12.5,
+      "gain": -18
+    },
+    {
+      "name": "paper",
+      "t": 18.0,
+      "gain": -20
+    },
+    {
+      "name": "pen",
+      "t": 18.0,
+      "gain": -18
+    },
+    {
+      "name": "ink",
+      "t": 18.5,
+      "gain": -18
+    },
+    {
+      "name": "paper",
+      "t": 24.0,
+      "gain": -20
+    },
+    {
+      "name": "pen",
+      "t": 24.0,
+      "gain": -18
+    },
+    {
+      "name": "ink",
+      "t": 24.5,
+      "gain": -18
+    },
+    {
+      "name": "paper",
+      "t": 30.0,
+      "gain": -20
+    },
+    {
+      "name": "pen",
+      "t": 30.0,
+      "gain": -18
+    },
+    {
+      "name": "ink",
+      "t": 30.5,
+      "gain": -18
+    },
+    {
+      "name": "paper",
+      "t": 42.0,
+      "gain": -20
+    },
+    {
+      "name": "pen",
+      "t": 42.0,
+      "gain": -18
+    },
+    {
+      "name": "ink",
+      "t": 42.5,
+      "gain": -18
+    },
+    {
+      "name": "paper",
+      "t": 48.0,
+      "gain": -20
+    },
+    {
+      "name": "pen",
+      "t": 48.0,
+      "gain": -18
+    },
+    {
+      "name": "ink",
+      "t": 48.5,
+      "gain": -18
+    },
+    {
+      "name": "rain",
+      "t": 60.0,
+      "gain": -24
+    },
+    {
+      "name": "thunder",
+      "t": 60.5,
+      "gain": -20
+    },
+    {
+      "name": "jet",
+      "t": 60.5,
+      "gain": -18
+    },
+    {
+      "name": "thunder",
+      "t": 72.0,
+      "gain": -18
+    },
+    {
+      "name": "paper",
+      "t": 72.0,
+      "gain": -20
+    },
+    {
+      "name": "stamp",
+      "t": 72.0,
+      "gain": -10
+    },
+    {
+      "name": "paper",
+      "t": 78.0,
+      "gain": -20
+    },
+    {
+      "name": "stamp",
+      "t": 78.0,
+      "gain": -10
+    },
+    {
+      "name": "paper",
+      "t": 90.0,
+      "gain": -20
+    },
+    {
+      "name": "gold",
+      "t": 90.5,
+      "gain": -15
+    },
+    {
+      "name": "paper",
+      "t": 102.0,
+      "gain": -20
+    },
+    {
+      "name": "pen",
+      "t": 102.0,
+      "gain": -18
+    },
+    {
+      "name": "ink",
+      "t": 102.5,
+      "gain": -18
+    },
+    {
+      "name": "paper",
+      "t": 120.0,
+      "gain": -20
+    },
+    {
+      "name": "pen",
+      "t": 120.0,
+      "gain": -18
+    },
+    {
+      "name": "stamp",
+      "t": 120.0,
+      "gain": -10
+    },
+    {
+      "name": "paper",
+      "t": 132.0,
+      "gain": -20
+    },
+    {
+      "name": "pen",
+      "t": 132.0,
+      "gain": -18
+    },
+    {
+      "name": "ink",
+      "t": 132.5,
+      "gain": -18
+    },
+    {
+      "name": "paper",
+      "t": 138.0,
+      "gain": -20
+    },
+    {
+      "name": "pen",
+      "t": 138.0,
+      "gain": -18
+    },
+    {
+      "name": "ink",
+      "t": 138.5,
+      "gain": -18
+    },
+    {
+      "name": "paper",
+      "t": 144.0,
+      "gain": -20
+    },
+    {
+      "name": "pen",
+      "t": 144.0,
+      "gain": -18
+    },
+    {
+      "name": "ink",
+      "t": 144.5,
+      "gain": -18
+    },
+    {
+      "name": "paper",
+      "t": 150.0,
+      "gain": -20
+    },
+    {
+      "name": "pen",
+      "t": 150.0,
+      "gain": -18
+    },
+    {
+      "name": "ink",
+      "t": 150.5,
+      "gain": -18
+    }
+  ]
+}

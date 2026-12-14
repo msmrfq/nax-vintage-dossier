@@ -1,0 +1,65 @@
+{
+  "local-standard": {
+    "profile": "local-standard",
+    "resolution": {
+      "width": 1280,
+      "height": 720
+    },
+    "fps": 30,
+    "concurrency": 1,
+    "quality": {
+      "preview_crf": 26,
+      "master_crf": 20,
+      "share_crf": 23,
+      "crf": 20
+    },
+    "muted": true,
+    "chunk_seconds": 60,
+    "audio_sample_rate": 48000,
+    "composition_width": 1920,
+    "composition_height": 1080,
+    "quality_tier": "master"
+  },
+  "local-1080p": {
+    "profile": "local-1080p",
+    "resolution": {
+      "width": 1920,
+      "height": 1080
+    },
+    "fps": 30,
+    "concurrency": 1,
+    "quality": {
+      "preview_crf": 26,
+      "master_crf": 20,
+      "share_crf": 23,
+      "crf": 20
+    },
+    "muted": true,
+    "chunk_seconds": 60,
+    "audio_sample_rate": 48000,
+    "composition_width": 1920,
+    "composition_height": 1080,
+    "quality_tier": "master"
+  },
+  "ci-standard": {
+    "profile": "ci-standard",
+    "resolution": {
+      "width": 1280,
+      "height": 720
+    },
+    "fps": 30,
+    "concurrency": 2,
+    "quality": {
+      "preview_crf": 26,
+      "master_crf": 20,
+      "share_crf": 23,
+      "crf": 20
+    },
+    "muted": true,
+    "chunk_seconds": 60,
+    "audio_sample_rate": 48000,
+    "composition_width": 1920,
+    "composition_height": 1080,
+    "quality_tier": "master"
+  }
+}

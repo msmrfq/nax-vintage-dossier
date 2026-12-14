@@ -1,0 +1,64 @@
+{
+  "$schema": "https://opencode.ai/config.json",
+  // Vintage Dossier PRO — OpenCode V2 project configuration.
+  // The global configuration determines the model.
+  // The built-in build agent remains the primary agent.
+  // Skills are auto-discovered from .opencode/skills/.
+  // Permissions for the seven production skills.
+  "permissions": [
+    {
+      "action": "skill",
+      "resource": "dossier-*",
+      "effect": "allow"
+    }
+  ],
+  "agents": {
+    // Independent, read-only rendering verification agent.
+    "render-reviewer": {
+      "description": "Independently audits VintageDossier rendering changes, contracts, media integrity, integration tests and remediation. Reports defects and verifies corrections without modifying source files.",
+      "mode": "subagent",
+      "permissions": [
+        {
+          "action": "edit",
+          "resource": "*",
+          "effect": "deny"
+        },
+        {
+          "action": "read",
+          "resource": "*",
+          "effect": "allow"
+        },
+        {
+          "action": "shell",
+          "resource": "*",
+          "effect": "allow"
+        },
+        {
+          "action": "subagent",
+          "resource": "*",
+          "effect": "deny"
+        },
+        {
+          "action": "question",
+          "resource": "*",
+          "effect": "deny"
+        }
+      ]
+    },
+    // Permit the primary build agent to launch only this reviewer.
+    "build": {
+      "permissions": [
+        {
+          "action": "subagent",
+          "resource": "*",
+          "effect": "deny"
+        },
+        {
+          "action": "subagent",
+          "resource": "render-reviewer",
+          "effect": "allow"
+        }
+      ]
+    }
+  }
+}

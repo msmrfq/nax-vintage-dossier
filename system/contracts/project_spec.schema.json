@@ -1,0 +1,19 @@
+{
+  "$schema": "http://json-schema.org/draft-07/schema#",
+  "title": "Project Specification",
+  "type": "object",
+  "required": ["slug", "topic", "duration_seconds", "mode", "created_at"],
+  "properties": {
+    "slug": { "type": "string", "pattern": "^[a-z0-9-]+$" },
+    "topic": { "type": "string", "minLength": 5 },
+    "duration_seconds": { "type": "integer", "minimum": 30, "maximum": 1200 },
+    "mode": { "type": "string", "enum": ["STEP", "AUTO"] },
+    "theme": { "type": "string", "enum": ["classicSepia", "noirSteel", "rajTeak", "coldWarGrey", "navalNavy", "desertKhaki", "bloodLeather", "ashDisaster"] },
+    "main_map_style": { "type": "string" },
+    "opener": { "type": "string" },
+    "voiceover_source": { "type": "string", "enum": ["user_recording", "tts", "pending"] },
+    "voiceover_voice": { "type": "string" },
+    "created_at": { "type": "string", "format": "date-time" },
+    "updated_at": { "type": "string", "format": "date-time" }
+  }
+}

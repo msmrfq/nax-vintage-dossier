@@ -1,0 +1,18 @@
+{
+  "comp_id": "SelfTest",
+  "cpu_cores": 20,
+  "results": {
+    "0.5": {
+      "warmup_time": 8.473,
+      "benchmark_time": 15.667,
+      "spf": 0.24,
+      "estimated_10min_min": 143.9
+    },
+    "1.0": {
+      "warmup_time": 11.669,
+      "benchmark_time": 32.608,
+      "spf": 0.698,
+      "estimated_10min_min": 418.8
+    }
+  }
+}

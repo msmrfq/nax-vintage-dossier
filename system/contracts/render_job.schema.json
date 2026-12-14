@@ -1,0 +1,156 @@
+{
+  "$schema": "http://json-schema.org/draft-07/schema#",
+  "$id": "render_job.schema.json",
+  "title": "Render Job",
+  "description": "One execution request: what to render and which overrides are permitted. Job overrides are validated before resolution; the resolved result is carried in effective_render_config (EffectiveRenderConfig).",
+  "type": "object",
+  "required": [
+    "job_id",
+    "composition_id",
+    "output_path",
+    "duration_frames",
+    "frame_range"
+  ],
+  "properties": {
+    "job_id": {
+      "type": "string",
+      "minLength": 1,
+      "description": "Unique identifier for this render job"
+    },
+    "composition_id": {
+      "type": "string",
+      "minLength": 1,
+      "description": "Remotion composition ID to render"
+    },
+    "output_path": {
+      "type": "string",
+      "minLength": 1,
+      "description": "Absolute or project-relative output file path (.mp4)"
+    },
+    "duration_frames": {
+      "type": "integer",
+      "minimum": 1,
+      "description": "Total composition duration in frames (authoritative timeline unit)"
+    },
+    "frame_range": {
+      "type": "object",
+      "description": "HALF-OPEN interval [start_frame, end_frame_exclusive). frame_count = end_frame_exclusive - start_frame.",
+      "required": ["start_frame", "end_frame_exclusive"],
+      "properties": {
+        "start_frame": {
+          "type": "integer",
+          "minimum": 0
+        },
+        "end_frame_exclusive": {
+          "type": "integer",
+          "minimum": 1
+        }
+      },
+      "additionalProperties": false
+    },
+    "profile": {
+      "type": "string",
+      "enum": ["local-standard", "local-1080p", "ci-standard"],
+      "description": "Optional profile selection for this job. Absent = global default profile."
+    },
+    "overrides": {
+      "type": "object",
+      "description": "Permitted job-level overrides applied AFTER profile resolution. Unknown keys are rejected (fail closed).",
+      "properties": {
+        "crf": {
+          "type": "integer",
+          "minimum": 15,
+          "maximum": 28,
+          "description": "Explicit CRF. Highest CRF precedence."
+        },
+        "quality_tier": {
+          "type": "string",
+          "enum": ["preview", "master", "share"]
+        },
+        "concurrency": {
+          "type": "integer",
+          "minimum": 1,
+          "maximum": 8
+        },
+        "scale": {
+          "type": "number",
+          "minimum": 0.25,
+          "maximum": 1.0
+        },
+        "muted": {
+          "type": "boolean",
+          "description": "Output mute policy for this job. Overrides the config default."
+        },
+        "log_level": {
+          "type": "string",
+          "enum": ["verbose", "info", "warn", "error"]
+        },
+        "chunk_seconds": {
+          "type": "integer",
+          "minimum": 30,
+          "maximum": 300
+        }
+      },
+      "additionalProperties": false
+    },
+    "effective_render_config": {
+      "type": "object",
+      "description": "Optional carried EffectiveRenderConfig (immutable resolved execution configuration).",
+      "required": [
+        "profile",
+        "resolution",
+        "fps",
+        "concurrency",
+        "quality",
+        "muted",
+        "chunk_seconds",
+        "audio_sample_rate",
+        "scale"
+      ],
+      "properties": {
+        "profile": {
+          "type": "string",
+          "enum": ["local-standard", "local-1080p", "ci-standard"]
+        },
+        "resolution": {
+          "type": "object",
+          "required": ["width", "height"],
+          "properties": {
+            "width": { "type": "integer", "enum": [1280, 1920] },
+            "height": { "type": "integer", "enum": [720, 1080] }
+          },
+          "additionalProperties": false
+        },
+        "fps": { "type": "integer", "const": 30 },
+        "concurrency": { "type": "integer", "minimum": 1, "maximum": 8 },
+        "quality": {
+          "type": "object",
+          "required": ["crf"],
+          "properties": {
+            "crf": { "type": "integer", "minimum": 15, "maximum": 28 },
+            "preview_crf": { "type": "integer", "minimum": 15, "maximum": 28 },
+            "master_crf": { "type": "integer", "minimum": 15, "maximum": 28 },
+            "share_crf": { "type": "integer", "minimum": 15, "maximum": 28 }
+          },
+          "additionalProperties": false
+        },
+        "muted": { "type": "boolean" },
+        "chunk_seconds": { "type": "integer", "minimum": 30, "maximum": 300 },
+        "audio_sample_rate": { "type": "integer", "const": 48000 },
+        "scale": { "type": "number", "minimum": 0.25, "maximum": 1.0 },
+        "composition_width": { "type": "integer", "minimum": 2 },
+        "composition_height": { "type": "integer", "minimum": 2 },
+        "log_level": {
+          "type": "string",
+          "enum": ["verbose", "info", "warn", "error"]
+        },
+        "quality_tier": {
+          "type": "string",
+          "enum": ["preview", "master", "share"]
+        }
+      },
+      "additionalProperties": false
+    }
+  },
+  "additionalProperties": false
+}

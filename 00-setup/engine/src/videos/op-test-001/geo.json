@@ -1,0 +1,141 @@
+{
+  "land": {
+    "type": "FeatureCollection",
+    "features": [
+      {
+        "type": "Feature",
+        "properties": {},
+        "geometry": {
+          "type": "Polygon",
+          "coordinates": [[
+            [68.0, 6.0], [68.0, 38.0], [98.0, 38.0], [98.0, 6.0], [68.0, 6.0]
+          ]]
+        }
+      }
+    ]
+  },
+  "countries": {
+    "India": {
+      "type": "Feature",
+      "properties": { "name": "India" },
+      "geometry": {
+        "type": "MultiPolygon",
+        "coordinates": [[[
+          [68.0, 8.0], [68.0, 37.0], [97.5, 37.0], [97.5, 8.0], [68.0, 8.0]
+        ]]]
+      }
+    },
+    "Bangladesh": {
+      "type": "Feature",
+      "properties": { "name": "Bangladesh" },
+      "geometry": {
+        "type": "MultiPolygon",
+        "coordinates": [[[
+          [88.0, 20.5], [88.0, 26.5], [92.5, 26.5], [92.5, 20.5], [88.0, 20.5]
+        ]]]
+      }
+    },
+    "Pakistan": {
+      "type": "Feature",
+      "properties": { "name": "Pakistan" },
+      "geometry": {
+        "type": "MultiPolygon",
+        "coordinates": [[[
+          [61.0, 23.5], [61.0, 37.0], [77.5, 37.0], [77.5, 23.5], [61.0, 23.5]
+        ]]]
+      }
+    },
+    "China": {
+      "type": "Feature",
+      "properties": { "name": "China" },
+      "geometry": {
+        "type": "MultiPolygon",
+        "coordinates": [[[
+          [73.0, 29.0], [73.0, 42.0], [98.0, 42.0], [98.0, 29.0], [73.0, 29.0]
+        ]]]
+      }
+    },
+    "Nepal": {
+      "type": "Feature",
+      "properties": { "name": "Nepal" },
+      "geometry": {
+        "type": "MultiPolygon",
+        "coordinates": [[[
+          [80.0, 26.3], [80.0, 30.4], [88.2, 30.4], [88.2, 26.3], [80.0, 26.3]
+        ]]]
+      }
+    },
+    "Bhutan": {
+      "type": "Feature",
+      "properties": { "name": "Bhutan" },
+      "geometry": {
+        "type": "MultiPolygon",
+        "coordinates": [[[
+          [88.7, 26.7], [88.7, 28.3], [92.1, 28.3], [92.1, 26.7], [88.7, 26.7]
+        ]]]
+      }
+    },
+    "Myanmar": {
+      "type": "Feature",
+      "properties": { "name": "Myanmar" },
+      "geometry": {
+        "type": "MultiPolygon",
+        "coordinates": [[[
+          [92.2, 9.5], [92.2, 28.5], [101.0, 28.5], [101.0, 9.5], [92.2, 9.5]
+        ]]]
+      }
+    },
+    "Sri Lanka": {
+      "type": "Feature",
+      "properties": { "name": "Sri Lanka" },
+      "geometry": {
+        "type": "MultiPolygon",
+        "coordinates": [[[
+          [79.6, 5.9], [79.6, 9.9], [81.9, 9.9], [81.9, 5.9], [79.6, 5.9]
+        ]]]
+      }
+    },
+    "Afghanistan": {
+      "type": "Feature",
+      "properties": { "name": "Afghanistan" },
+      "geometry": {
+        "type": "MultiPolygon",
+        "coordinates": [[[
+          [60.5, 29.4], [60.5, 38.5], [75.0, 38.5], [75.0, 29.4], [60.5, 29.4]
+        ]]]
+      }
+    }
+  },
+  "detail": {
+    "India": {
+      "type": "Feature",
+      "properties": { "name": "India" },
+      "geometry": {
+        "type": "MultiPolygon",
+        "coordinates": [[[
+          [68.0, 8.0], [68.0, 37.0], [97.5, 37.0], [97.5, 8.0], [68.0, 8.0]
+        ]]]
+      }
+    },
+    "Bangladesh": {
+      "type": "Feature",
+      "properties": { "name": "Bangladesh" },
+      "geometry": {
+        "type": "MultiPolygon",
+        "coordinates": [[[
+          [88.0, 20.5], [88.0, 26.5], [92.5, 26.5], [92.5, 20.5], [88.0, 20.5]
+        ]]]
+      }
+    },
+    "Pakistan": {
+      "type": "Feature",
+      "properties": { "name": "Pakistan" },
+      "geometry": {
+        "type": "MultiPolygon",
+        "coordinates": [[[
+          [61.0, 23.5], [61.0, 37.0], [77.5, 37.0], [77.5, 23.5], [61.0, 23.5]
+        ]]]
+      }
+    }
+  }
+}

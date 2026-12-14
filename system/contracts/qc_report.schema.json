@@ -1,0 +1,39 @@
+{
+  "$schema": "http://json-schema.org/draft-07/schema#",
+  "title": "QC Report",
+  "type": "object",
+  "required": ["video_path", "duration_seconds", "fps", "resolution", "audio_lufs", "audio_true_peak_db", "fx_under_voice_lu", "checks"],
+  "properties": {
+    "video_path": { "type": "string" },
+    "duration_seconds": { "type": "number" },
+    "fps": { "type": "number" },
+    "resolution": { "type": "string" },
+    "audio_lufs": { "type": "number" },
+    "audio_true_peak_db": { "type": "number" },
+    "fx_under_voice_lu": { "type": "number" },
+    "checks": {
+      "type": "object",
+      "properties": {
+        "duration_matches_voice": { "type": "boolean" },
+        "no_black_frames": { "type": "boolean" },
+        "no_static_over_1s": { "type": "boolean" },
+        "section_variety_ok": { "type": "boolean" },
+        "labels_unclipped": { "type": "boolean" },
+        "dates_match_research": { "type": "boolean" },
+        "word_sync_ok": { "type": "boolean" },
+        "contact_sheet_reviewed": { "type": "boolean" },
+        "credits_complete": { "type": "boolean" }
+      }
+    },
+    "mixer_report": {
+      "type": "object",
+      "properties": {
+        "placed": { "type": "object" },
+        "silent_camera_muted": { "type": "object" },
+        "per_second_table": { "type": "array", "items": { "type": "string" } }
+      }
+    },
+    "issues": { "type": "array", "items": { "type": "string" } },
+    "passed": { "type": "boolean" }
+  }
+}

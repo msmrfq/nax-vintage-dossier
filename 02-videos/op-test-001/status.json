@@ -1,0 +1,182 @@
+{
+  "slug": "op-test-001",
+  "current_state": "PRODUCTION",
+  "mode": "STEP",
+  "created_at": "2026-12-12T01:46:26.893530Z",
+  "updated_at": "2026-12-12T03:32:30.304867Z",
+  "project_spec": {},
+  "stage_history": [
+    {
+      "stage": "TOPIC_SELECTION",
+      "status": "completed",
+      "completed_by": "agent",
+      "timestamp": "2026-12-12T02:01:43.058187Z",
+      "artifacts": [
+        "topics (in chat, Stage 1 final shortlist)"
+      ],
+      "notes": "Stage 1 topics delivered and approved by user"
+    },
+    {
+      "stage": "RESEARCH",
+      "status": "completed",
+      "completed_by": "agent",
+      "timestamp": "2026-12-12T02:05:00.436200Z",
+      "artifacts": [
+        "research.md",
+        "sources.json",
+        "fact_check.md"
+      ],
+      "notes": ""
+    },
+    {
+      "stage": "LENGTH_SPECIFICATION",
+      "status": "completed",
+      "completed_by": "agent",
+      "timestamp": "2026-12-12T02:07:50.107965Z",
+      "artifacts": [
+        "length_spec.json"
+      ],
+      "notes": ""
+    },
+    {
+      "stage": "SCRIPT",
+      "status": "completed",
+      "completed_by": "agent",
+      "timestamp": "2026-12-12T02:10:32.937485Z",
+      "artifacts": [
+        "script.md",
+        "script_spoken.txt"
+      ],
+      "notes": ""
+    },
+    {
+      "stage": "STORYBOARD",
+      "status": "completed",
+      "completed_by": "agent",
+      "timestamp": "2026-12-12T02:11:46.734299Z",
+      "artifacts": [
+        "storyboard.json"
+      ],
+      "notes": ""
+    },
+    {
+      "stage": "VOICEOVER",
+      "status": "completed",
+      "completed_by": "agent",
+      "timestamp": "2026-12-12T02:13:51.718067Z",
+      "artifacts": [
+        "voiceover_instructions.txt"
+      ],
+      "notes": ""
+    },
+    {
+      "stage": "MATERIAL_CHECK",
+      "status": "completed",
+      "completed_by": "agent",
+      "timestamp": "2026-12-12T02:17:22.554544Z",
+      "artifacts": [
+        "material_checklist.json"
+      ],
+      "notes": ""
+    },
+    {
+      "stage": "READY_FOR_PRODUCTION",
+      "status": "completed",
+      "completed_by": "agent",
+      "timestamp": "2026-12-12T03:32:02.062777Z",
+      "artifacts": [
+        "material_checklist.json"
+      ],
+      "notes": ""
+    },
+    {
+      "stage": "PRODUCTION",
+      "status": "completed",
+      "completed_by": "agent",
+      "timestamp": "2026-12-12T03:32:30.304847Z",
+      "artifacts": [
+        "World.tsx",
+        "Diorama.tsx"
+      ],
+      "notes": ""
+    }
+  ],
+  "approvals": [
+    {
+      "stage": "TOPIC_SELECTION",
+      "decision": "APPROVE",
+      "by": "user",
+      "timestamp": "2026-12-12T02:00:40.040455Z",
+      "artifact_version": "",
+      "feedback": "Stage 1 approved after final editorial correction; topic: Battle of Plassey (1757)"
+    },
+    {
+      "stage": "RESEARCH",
+      "decision": "APPROVE",
+      "by": "user",
+      "timestamp": "2026-12-12T02:05:00.435322Z",
+      "artifact_version": "",
+      "feedback": "Stage 1 approved; proceeding to research"
+    },
+    {
+      "stage": "LENGTH_SPECIFICATION",
+      "decision": "APPROVE",
+      "by": "user",
+      "timestamp": "2026-12-12T02:07:50.106644Z",
+      "artifact_version": "",
+      "feedback": "Research approved; proceeding to length specification"
+    },
+    {
+      "stage": "SCRIPT",
+      "decision": "APPROVE",
+      "by": "user",
+      "timestamp": "2026-12-12T02:10:32.933998Z",
+      "artifact_version": "",
+      "feedback": "Length specification approved: Option 5 (5 minutes, ~750 words)"
+    },
+    {
+      "stage": "STORYBOARD",
+      "decision": "APPROVE",
+      "by": "user",
+      "timestamp": "2026-12-12T02:11:46.733384Z",
+      "artifact_version": "",
+      "feedback": "Script approved; proceeding to storyboard"
+    },
+    {
+      "stage": "VOICEOVER",
+      "decision": "APPROVE",
+      "by": "user",
+      "timestamp": "2026-12-12T02:13:51.717259Z",
+      "artifact_version": "",
+      "feedback": "Storyboard approved; proceeding to voiceover"
+    },
+    {
+      "stage": "MATERIAL_CHECK",
+      "decision": "APPROVE",
+      "by": "user",
+      "timestamp": "2026-12-12T02:17:22.553420Z",
+      "artifact_version": "",
+      "feedback": "Voiceover complete; proceeding to material check"
+    },
+    {
+      "stage": "READY_FOR_PRODUCTION",
+      "decision": "APPROVE",
+      "by": "user",
+      "timestamp": "2026-12-12T03:32:02.060823Z",
+      "artifact_version": "",
+      "feedback": "All 5 mandatory images downloaded and verified"
+    },
+    {
+      "stage": "PRODUCTION",
+      "decision": "APPROVE",
+      "by": "user",
+      "timestamp": "2026-12-12T03:32:30.303959Z",
+      "artifact_version": "",
+      "feedback": "Starting production build"
+    }
+  ],
+  "errors": [],
+  "render_status": "pending",
+  "qc_status": "pending",
+  "final_output_path": ""
+}

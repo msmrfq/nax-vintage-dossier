@@ -1,0 +1,44 @@
+{
+  "$schema": "http://json-schema.org/draft-07/schema#",
+  "title": "Storyboard",
+  "type": "object",
+  "required": ["theme", "main_map_style", "opener", "living_illustrations", "sections"],
+  "properties": {
+    "theme": { "type": "string", "enum": ["classicSepia", "noirSteel", "rajTeak", "coldWarGrey", "navalNavy", "desertKhaki", "bloodLeather", "ashDisaster"] },
+    "main_map_style": { "type": "string" },
+    "opener": { "type": "string" },
+    "living_illustrations": {
+      "type": "array",
+      "items": {
+        "type": "object",
+        "required": ["scene_type", "description", "niche"],
+        "properties": {
+          "scene_type": { "type": "string" },
+          "description": { "type": "string" },
+          "niche": { "type": "string" }
+        }
+      }
+    },
+    "sections": {
+      "type": "array",
+      "items": {
+        "type": "object",
+        "required": ["index", "time_start", "time_end", "words", "environment", "editing_device", "what_moves", "camera_move", "sound_cue", "requires_photo"],
+        "properties": {
+          "index": { "type": "integer", "minimum": 1 },
+          "time_start": { "type": "number", "minimum": 0 },
+          "time_end": { "type": "number", "minimum": 0 },
+          "words": { "type": "string" },
+          "environment": { "type": "string", "enum": ["calendar", "globe", "chart", "living_illustration", "document", "data_card", "blueprint", "desk"] },
+          "editing_device": { "type": "integer", "minimum": 1, "maximum": 20 },
+          "what_moves": { "type": "string" },
+          "camera_move": { "type": "string" },
+          "sound_cue": { "type": "string" },
+          "requires_photo": { "type": "boolean" },
+          "photo_person": { "type": "string" }
+        }
+      }
+    },
+    "recording_instructions": { "type": "string" }
+  }
+}

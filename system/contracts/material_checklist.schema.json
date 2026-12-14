@@ -1,0 +1,26 @@
+{
+  "$schema": "http://json-schema.org/draft-07/schema#",
+  "title": "Material Checklist (Stage 7)",
+  "type": "object",
+  "required": ["items"],
+  "properties": {
+    "items": {
+      "type": "array",
+      "items": {
+        "type": "object",
+        "required": ["filename", "person_name", "person_role", "photo_description", "search_query", "source_url", "min_width_px", "mandatory"],
+        "properties": {
+          "filename": { "type": "string", "pattern": "^[0-9]{2}_[a-z-]+\\.jpg$" },
+          "person_name": { "type": "string" },
+          "person_role": { "type": "string" },
+          "photo_description": { "type": "string" },
+          "search_query": { "type": "string" },
+          "source_url": { "type": "string", "format": "uri" },
+          "min_width_px": { "type": "integer", "minimum": 800, "default": 1000 },
+          "mandatory": { "type": "boolean", "default": true }
+        }
+      }
+    },
+    "no_material_needed": { "type": "boolean", "default": false }
+  }
+}

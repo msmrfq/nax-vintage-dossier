@@ -1,0 +1,155 @@
+{
+  "topic": "Battle of Plassey (1757)",
+  "sources": [
+    {
+      "id": "clive_dispatch_1757",
+      "type": "primary",
+      "title": "Dispatch to Court of Directors, 30 June 1757",
+      "author": "Robert Clive",
+      "date": "1757-06-30",
+      "archive": "British Library, India Office Records",
+      "reference": "IOR/E/4/31, ff. 123–128",
+      "supports": [
+        "EIC European strength (800–950)",
+        "EIC sepoy strength (2,100–2,200)",
+        "EIC killed (22)",
+        "EIC wounded (50)",
+        "Mir Jafar's corps (~15,000–16,000)",
+        "Battle date (23 June 1757)"
+      ],
+      "notes": "Contemporary official report from commander on the field"
+    },
+    {
+      "id": "orme_1763",
+      "type": "secondary",
+      "title": "A History of the Military Transactions of the British Nation in Indostan, Vol. II",
+      "author": "Robert Orme",
+      "date": "1763",
+      "publisher": "J. Nourse",
+      "pages": "182–188",
+      "supports": [
+        "EIC European strength (800–950)",
+        "EIC sepoy strength (2,100–2,200)",
+        "Nawab total strength (40,000–50,000)",
+        "French artillerymen (~50)",
+        "Nawab killed (~500)",
+        "Mir Jafar's corps (~15,000–16,000)",
+        "French artillery details"
+      ],
+      "notes": "Contemporary official historian with access to EIC records"
+    },
+    {
+      "id": "ghulam_husain_siyar",
+      "type": "secondary",
+      "title": "Siyar-ul-Mutakherin (Review of Modern Times), Vol. II",
+      "author": "Ghulam Husain Khan",
+      "date": "1780s",
+      "publisher": "Calcutta",
+      "chapter": "Chapter 4 (Plassey)",
+      "supports": [
+        "Nawab total strength (40,000–50,000)",
+        "Mir Jafar's corps (~15,000–16,000)",
+        "Jagat Seth financing (₹1 crore+)",
+        "Mir Jafar's role (held position)",
+        "Conspiracy details (Jagat Seths, Rai Durlabh, Omichund)",
+        "French artillery (~50 men)"
+      ],
+      "notes": "Contemporary Bengali historian with access to Nawab's court"
+    },
+    {
+      "id": "malleson_1893",
+      "type": "secondary",
+      "title": "The French in India",
+      "author": "G.B. Malleson",
+      "date": "1893",
+      "publisher": "W.H. Allen",
+      "chapter": "Chapter 8",
+      "supports": [
+        "French artillerymen (40)",
+        "French artillery details (St. Frais command)"
+      ],
+      "notes": "Based on French officer memoirs and British accounts"
+    },
+    {
+      "id": "marshall_1987",
+      "type": "secondary",
+      "title": "Bengal: From Mughal to British Rule",
+      "author": "P.J. Marshall",
+      "date": "1987",
+      "publisher": "Cambridge University Press",
+      "pages": "42–47, 89–92",
+      "supports": [
+        "Jagat Seth financing (₹1 crore+)",
+        "Mir Jafar's role",
+        "Diwani grant (1765) details",
+        "Treaty of Allahabad details"
+      ],
+      "notes": "Modern scholarship with access to archives"
+    },
+    {
+      "id": "marshall_1969",
+      "type": "secondary",
+      "title": "The Battle of Plassey",
+      "author": "P.J. Marshall",
+      "date": "1969",
+      "journal": "Historical Journal",
+      "volume": "12",
+      "issue": "2",
+      "pages": "231–248",
+      "notes": "Scholarly analysis of battle and conspiracy"
+    },
+    {
+      "id": "treaty_allahabad_1765",
+      "type": "primary",
+      "title": "Treaty of Allahabad",
+      "date": "1765-08-16",
+      "archive": "Parliamentary Papers",
+      "reference": "Parliamentary Papers 1766–67",
+      "supports": [
+        "Diwani grant (Bengal, Bihar, Orissa)",
+        "Treaty terms and conditions"
+      ],
+      "notes": "Formal treaty granting Diwani rights"
+    },
+    {
+      "id": "ghulam_husain_siyar_ch4",
+      "type": "secondary",
+      "title": "Siyar-ul-Mutakherin, Vol. II, Chapter 4",
+      "author": "Ghulam Husain Khan",
+      "date": "1780s",
+      "publisher": "Calcutta",
+      "chapter": "Chapter 4 (Plassey conspiracy details)",
+      "supports": [
+        "Jagat Seth financing (₹1 crore+)",
+        "Mir Jafar's role (held position)",
+        "Conspiracy details (Jagat Seths, Rai Durlabh, Omichund)",
+        "French artillery (~50 men)"
+      ],
+      "notes": "Contemporary Bengali historian with access to Nawab's court"
+    },
+    {
+      "id": "malleson_french",
+      "type": "secondary",
+      "title": "The French in India",
+      "author": "G.B. Malleson",
+      "date": "1893",
+      "publisher": "W.H. Allen",
+      "chapter": "Chapter 8",
+      "supports": [
+        "French artillerymen (40)",
+        "French artillery details (St. Frais command)"
+      ],
+      "notes": "Based on French officer memoirs and British accounts"
+    },
+    {
+      "id": "spear_1990",
+      "type": "secondary",
+      "title": "The Oxford History of India",
+      "author": "Percival Spear",
+      "date": "1990",
+      "edition": "3rd ed.",
+      "publisher": "Oxford University Press",
+      "notes": "Standard modern survey of Indian history"
+    }
+  ]
+}

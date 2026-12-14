@@ -1,0 +1,1827 @@
+[
+ {
+  "word": "The",
+  "start": 0.125,
+  "end": 0.32
+ },
+ {
+  "word": "year",
+  "start": 0.32,
+  "end": 0.581
+ },
+ {
+  "word": "is",
+  "start": 0.581,
+  "end": 0.711
+ },
+ {
+  "word": "seventeen",
+  "start": 0.711,
+  "end": 1.297
+ },
+ {
+  "word": "fifty-seven",
+  "start": 1.297,
+  "end": 2.414
+ },
+ {
+  "word": "The",
+  "start": 2.414,
+  "end": 2.609
+ },
+ {
+  "word": "place",
+  "start": 2.609,
+  "end": 2.935
+ },
+ {
+  "word": "is",
+  "start": 2.935,
+  "end": 3.065
+ },
+ {
+  "word": "Bengal",
+  "start": 3.065,
+  "end": 3.706
+ },
+ {
+  "word": "the",
+  "start": 3.706,
+  "end": 3.901
+ },
+ {
+  "word": "richest",
+  "start": 3.901,
+  "end": 4.357
+ },
+ {
+  "word": "province",
+  "start": 4.357,
+  "end": 4.878
+ },
+ {
+  "word": "of",
+  "start": 4.878,
+  "end": 5.009
+ },
+ {
+  "word": "the",
+  "start": 5.009,
+  "end": 5.204
+ },
+ {
+  "word": "Mughal",
+  "start": 5.204,
+  "end": 5.595
+ },
+ {
+  "word": "Empire",
+  "start": 5.595,
+  "end": 6.336
+ },
+ {
+  "word": "On",
+  "start": 6.336,
+  "end": 6.466
+ },
+ {
+  "word": "June",
+  "start": 6.466,
+  "end": 6.726
+ },
+ {
+  "word": "twenty-third",
+  "start": 6.726,
+  "end": 7.758
+ },
+ {
+  "word": "near",
+  "start": 7.758,
+  "end": 8.019
+ },
+ {
+  "word": "a",
+  "start": 8.019,
+  "end": 8.149
+ },
+ {
+  "word": "mango",
+  "start": 8.149,
+  "end": 8.475
+ },
+ {
+  "word": "grove",
+  "start": 8.475,
+  "end": 8.8
+ },
+ {
+  "word": "by",
+  "start": 8.8,
+  "end": 8.93
+ },
+ {
+  "word": "the",
+  "start": 8.93,
+  "end": 9.126
+ },
+ {
+  "word": "Bhagirathi",
+  "start": 9.126,
+  "end": 9.777
+ },
+ {
+  "word": "River",
+  "start": 9.777,
+  "end": 10.103
+ },
+ {
+  "word": "three",
+  "start": 10.103,
+  "end": 10.429
+ },
+ {
+  "word": "thousand",
+  "start": 10.429,
+  "end": 10.95
+ },
+ {
+  "word": "men",
+  "start": 10.95,
+  "end": 11.145
+ },
+ {
+  "word": "face",
+  "start": 11.145,
+  "end": 11.406
+ },
+ {
+  "word": "fifty",
+  "start": 11.406,
+  "end": 11.731
+ },
+ {
+  "word": "thousand",
+  "start": 11.731,
+  "end": 12.652
+ },
+ {
+  "word": "On",
+  "start": 12.652,
+  "end": 12.783
+ },
+ {
+  "word": "paper",
+  "start": 12.783,
+  "end": 13.108
+ },
+ {
+  "word": "the",
+  "start": 13.108,
+  "end": 13.304
+ },
+ {
+  "word": "result",
+  "start": 13.304,
+  "end": 13.694
+ },
+ {
+  "word": "is",
+  "start": 13.694,
+  "end": 13.825
+ },
+ {
+  "word": "inevitable",
+  "start": 13.825,
+  "end": 14.901
+ },
+ {
+  "word": "But",
+  "start": 14.901,
+  "end": 15.096
+ },
+ {
+  "word": "the",
+  "start": 15.096,
+  "end": 15.292
+ },
+ {
+  "word": "battle",
+  "start": 15.292,
+  "end": 15.683
+ },
+ {
+  "word": "is",
+  "start": 15.683,
+  "end": 15.813
+ },
+ {
+  "word": "decided",
+  "start": 15.813,
+  "end": 16.269
+ },
+ {
+  "word": "before",
+  "start": 16.269,
+  "end": 16.66
+ },
+ {
+  "word": "the",
+  "start": 16.66,
+  "end": 16.855
+ },
+ {
+  "word": "first",
+  "start": 16.855,
+  "end": 17.181
+ },
+ {
+  "word": "shot",
+  "start": 17.181,
+  "end": 17.441
+ },
+ {
+  "word": "is",
+  "start": 17.441,
+  "end": 17.572
+ },
+ {
+  "word": "fired",
+  "start": 17.572,
+  "end": 18.322
+ },
+ {
+  "word": "Robert",
+  "start": 18.322,
+  "end": 18.713
+ },
+ {
+  "word": "Clive",
+  "start": 18.713,
+  "end": 19.039
+ },
+ {
+  "word": "commands",
+  "start": 19.039,
+  "end": 19.56
+ },
+ {
+  "word": "the",
+  "start": 19.56,
+  "end": 19.755
+ },
+ {
+  "word": "East",
+  "start": 19.755,
+  "end": 20.016
+ },
+ {
+  "word": "India",
+  "start": 20.016,
+  "end": 20.341
+ },
+ {
+  "word": "Company's",
+  "start": 20.341,
+  "end": 20.928
+ },
+ {
+  "word": "army",
+  "start": 20.928,
+  "end": 21.188
+ },
+ {
+  "word": "eight",
+  "start": 21.188,
+  "end": 21.514
+ },
+ {
+  "word": "hundred",
+  "start": 21.514,
+  "end": 21.97
+ },
+ {
+  "word": "European",
+  "start": 21.97,
+  "end": 22.491
+ },
+ {
+  "word": "soldiers",
+  "start": 22.491,
+  "end": 23.012
+ },
+ {
+  "word": "twenty-one",
+  "start": 23.012,
+  "end": 23.663
+ },
+ {
+  "word": "hundred",
+  "start": 23.663,
+  "end": 24.119
+ },
+ {
+  "word": "Indian",
+  "start": 24.119,
+  "end": 24.51
+ },
+ {
+  "word": "sepoys",
+  "start": 24.51,
+  "end": 24.901
+ },
+ {
+  "word": "and",
+  "start": 24.901,
+  "end": 25.096
+ },
+ {
+  "word": "six",
+  "start": 25.096,
+  "end": 25.291
+ },
+ {
+  "word": "field",
+  "start": 25.291,
+  "end": 25.617
+ },
+ {
+  "word": "guns",
+  "start": 25.617,
+  "end": 25.878
+ },
+ {
+  "word": "Opposing",
+  "start": 25.878,
+  "end": 26.399
+ },
+ {
+  "word": "him",
+  "start": 26.399,
+  "end": 26.944
+ },
+ {
+  "word": "the",
+  "start": 26.944,
+  "end": 27.14
+ },
+ {
+  "word": "young",
+  "start": 27.14,
+  "end": 27.465
+ },
+ {
+  "word": "Nawab",
+  "start": 27.465,
+  "end": 27.791
+ },
+ {
+  "word": "Siraj-ud-Daulah",
+  "start": 27.791,
+  "end": 28.768
+ },
+ {
+  "word": "leads",
+  "start": 28.768,
+  "end": 29.094
+ },
+ {
+  "word": "an",
+  "start": 29.094,
+  "end": 29.224
+ },
+ {
+  "word": "army",
+  "start": 29.224,
+  "end": 29.484
+ },
+ {
+  "word": "fifty",
+  "start": 29.484,
+  "end": 29.81
+ },
+ {
+  "word": "thousand",
+  "start": 29.81,
+  "end": 30.331
+ },
+ {
+  "word": "strong",
+  "start": 30.331,
+  "end": 30.722
+ },
+ {
+  "word": "backed",
+  "start": 30.722,
+  "end": 31.113
+ },
+ {
+  "word": "by",
+  "start": 31.113,
+  "end": 31.243
+ },
+ {
+  "word": "forty",
+  "start": 31.243,
+  "end": 31.569
+ },
+ {
+  "word": "French",
+  "start": 31.569,
+  "end": 31.959
+ },
+ {
+  "word": "artillerymen",
+  "start": 31.959,
+  "end": 32.741
+ },
+ {
+  "word": "and",
+  "start": 32.741,
+  "end": 32.936
+ },
+ {
+  "word": "their",
+  "start": 32.936,
+  "end": 33.262
+ },
+ {
+  "word": "heavy",
+  "start": 33.262,
+  "end": 33.588
+ },
+ {
+  "word": "guns",
+  "start": 33.588,
+  "end": 33.848
+ },
+ {
+  "word": "The",
+  "start": 33.848,
+  "end": 34.044
+ },
+ {
+  "word": "numbers",
+  "start": 34.044,
+  "end": 34.5
+ },
+ {
+  "word": "are",
+  "start": 34.5,
+  "end": 34.695
+ },
+ {
+  "word": "overwhelming",
+  "start": 34.695,
+  "end": 35.852
+ },
+ {
+  "word": "Yet",
+  "start": 35.852,
+  "end": 36.047
+ },
+ {
+  "word": "by",
+  "start": 36.047,
+  "end": 36.177
+ },
+ {
+  "word": "sunset",
+  "start": 36.177,
+  "end": 36.568
+ },
+ {
+  "word": "the",
+  "start": 36.568,
+  "end": 37.164
+ },
+ {
+  "word": "Nawab's",
+  "start": 37.164,
+  "end": 37.619
+ },
+ {
+  "word": "army",
+  "start": 37.619,
+  "end": 37.88
+ },
+ {
+  "word": "is",
+  "start": 37.88,
+  "end": 38.285
+ },
+ {
+  "word": "in",
+  "start": 38.285,
+  "end": 38.416
+ },
+ {
+  "word": "flight",
+  "start": 38.416,
+  "end": 38.806
+ },
+ {
+  "word": "and",
+  "start": 38.806,
+  "end": 39.002
+ },
+ {
+  "word": "a",
+  "start": 39.002,
+  "end": 39.132
+ },
+ {
+  "word": "new",
+  "start": 39.132,
+  "end": 39.327
+ },
+ {
+  "word": "Nawab",
+  "start": 39.327,
+  "end": 39.653
+ },
+ {
+  "word": "sits",
+  "start": 39.653,
+  "end": 40.164
+ },
+ {
+  "word": "on",
+  "start": 40.164,
+  "end": 40.294
+ },
+ {
+  "word": "the",
+  "start": 40.294,
+  "end": 40.489
+ },
+ {
+  "word": "throne",
+  "start": 40.489,
+  "end": 40.88
+ },
+ {
+  "word": "of",
+  "start": 40.88,
+  "end": 41.01
+ },
+ {
+  "word": "Bengal",
+  "start": 41.01,
+  "end": 41.401
+ },
+ {
+  "word": "The",
+  "start": 41.401,
+  "end": 41.597
+ },
+ {
+  "word": "battle",
+  "start": 41.597,
+  "end": 41.987
+ },
+ {
+  "word": "is",
+  "start": 41.987,
+  "end": 42.118
+ },
+ {
+  "word": "not",
+  "start": 42.118,
+  "end": 42.313
+ },
+ {
+  "word": "won",
+  "start": 42.313,
+  "end": 42.933
+ },
+ {
+  "word": "by",
+  "start": 42.933,
+  "end": 43.064
+ },
+ {
+  "word": "courage",
+  "start": 43.064,
+  "end": 43.52
+ },
+ {
+  "word": "or",
+  "start": 43.52,
+  "end": 43.65
+ },
+ {
+  "word": "tactics",
+  "start": 43.65,
+  "end": 44.106
+ },
+ {
+  "word": "It",
+  "start": 44.106,
+  "end": 44.236
+ },
+ {
+  "word": "is",
+  "start": 44.236,
+  "end": 44.366
+ },
+ {
+  "word": "won",
+  "start": 44.366,
+  "end": 44.562
+ },
+ {
+  "word": "in",
+  "start": 44.562,
+  "end": 44.692
+ },
+ {
+  "word": "a",
+  "start": 44.692,
+  "end": 44.822
+ },
+ {
+  "word": "counting",
+  "start": 44.822,
+  "end": 45.693
+ },
+ {
+  "word": "house",
+  "start": 45.693,
+  "end": 46.019
+ },
+ {
+  "word": "in",
+  "start": 46.019,
+  "end": 46.149
+ },
+ {
+  "word": "Calcutta",
+  "start": 46.149,
+  "end": 46.67
+ },
+ {
+  "word": "where",
+  "start": 46.67,
+  "end": 46.996
+ },
+ {
+  "word": "the",
+  "start": 46.996,
+  "end": 47.191
+ },
+ {
+  "word": "Jagat",
+  "start": 47.191,
+  "end": 47.517
+ },
+ {
+  "word": "Seth",
+  "start": 47.517,
+  "end": 47.778
+ },
+ {
+  "word": "banking",
+  "start": 47.778,
+  "end": 48.234
+ },
+ {
+  "word": "house",
+  "start": 48.234,
+  "end": 48.559
+ },
+ {
+  "word": "agrees",
+  "start": 48.559,
+  "end": 48.95
+ },
+ {
+  "word": "to",
+  "start": 48.95,
+  "end": 49.08
+ },
+ {
+  "word": "pay",
+  "start": 49.08,
+  "end": 49.276
+ },
+ {
+  "word": "one",
+  "start": 49.276,
+  "end": 49.471
+ },
+ {
+  "word": "crore",
+  "start": 49.471,
+  "end": 49.797
+ },
+ {
+  "word": "rupees",
+  "start": 49.797,
+  "end": 50.188
+ },
+ {
+  "word": "to",
+  "start": 50.188,
+  "end": 50.318
+ },
+ {
+  "word": "the",
+  "start": 50.318,
+  "end": 50.513
+ },
+ {
+  "word": "Company",
+  "start": 50.513,
+  "end": 50.969
+ },
+ {
+  "word": "in",
+  "start": 50.969,
+  "end": 51.099
+ },
+ {
+  "word": "exchange",
+  "start": 51.099,
+  "end": 51.62
+ },
+ {
+  "word": "for",
+  "start": 51.62,
+  "end": 51.816
+ },
+ {
+  "word": "a",
+  "start": 51.816,
+  "end": 51.946
+ },
+ {
+  "word": "new",
+  "start": 51.946,
+  "end": 52.142
+ },
+ {
+  "word": "Nawab",
+  "start": 52.142,
+  "end": 52.467
+ },
+ {
+  "word": "It",
+  "start": 52.467,
+  "end": 52.597
+ },
+ {
+  "word": "is",
+  "start": 52.597,
+  "end": 52.728
+ },
+ {
+  "word": "won",
+  "start": 52.728,
+  "end": 52.923
+ },
+ {
+  "word": "in",
+  "start": 52.923,
+  "end": 53.053
+ },
+ {
+  "word": "the",
+  "start": 53.053,
+  "end": 53.249
+ },
+ {
+  "word": "tent",
+  "start": 53.249,
+  "end": 53.509
+ },
+ {
+  "word": "of",
+  "start": 53.509,
+  "end": 54.065
+ },
+ {
+  "word": "Mir",
+  "start": 54.065,
+  "end": 54.26
+ },
+ {
+  "word": "Jafar",
+  "start": 54.26,
+  "end": 54.586
+ },
+ {
+  "word": "the",
+  "start": 54.586,
+  "end": 54.781
+ },
+ {
+  "word": "Nawab's",
+  "start": 54.781,
+  "end": 55.237
+ },
+ {
+  "word": "commander",
+  "start": 55.237,
+  "end": 55.823
+ },
+ {
+  "word": "who",
+  "start": 55.823,
+  "end": 56.019
+ },
+ {
+  "word": "agrees",
+  "start": 56.019,
+  "end": 56.409
+ },
+ {
+  "word": "to",
+  "start": 56.409,
+  "end": 56.54
+ },
+ {
+  "word": "hold",
+  "start": 56.54,
+  "end": 56.8
+ },
+ {
+  "word": "his",
+  "start": 56.8,
+  "end": 56.996
+ },
+ {
+  "word": "fifteen",
+  "start": 56.996,
+  "end": 57.452
+ },
+ {
+  "word": "thousand",
+  "start": 57.452,
+  "end": 57.973
+ },
+ {
+  "word": "men",
+  "start": 57.973,
+  "end": 58.168
+ },
+ {
+  "word": "in",
+  "start": 58.168,
+  "end": 58.298
+ },
+ {
+  "word": "place",
+  "start": 58.298,
+  "end": 58.624
+ },
+ {
+  "word": "while",
+  "start": 58.624,
+  "end": 58.95
+ },
+ {
+  "word": "the",
+  "start": 58.95,
+  "end": 59.145
+ },
+ {
+  "word": "battle",
+  "start": 59.145,
+  "end": 59.536
+ },
+ {
+  "word": "turns",
+  "start": 59.536,
+  "end": 59.861
+ },
+ {
+  "word": "It",
+  "start": 59.861,
+  "end": 59.992
+ },
+ {
+  "word": "is",
+  "start": 59.992,
+  "end": 60.122
+ },
+ {
+  "word": "won",
+  "start": 60.122,
+  "end": 60.317
+ },
+ {
+  "word": "when",
+  "start": 60.317,
+  "end": 60.578
+ },
+ {
+  "word": "the",
+  "start": 60.578,
+  "end": 60.773
+ },
+ {
+  "word": "French",
+  "start": 60.773,
+  "end": 61.164
+ },
+ {
+  "word": "artillery",
+  "start": 61.164,
+  "end": 62.1
+ },
+ {
+  "word": "falls",
+  "start": 62.1,
+  "end": 62.426
+ },
+ {
+  "word": "silent",
+  "start": 62.426,
+  "end": 62.817
+ },
+ {
+  "word": "their",
+  "start": 62.817,
+  "end": 63.143
+ },
+ {
+  "word": "powder",
+  "start": 63.143,
+  "end": 63.533
+ },
+ {
+  "word": "dampened",
+  "start": 63.533,
+  "end": 64.054
+ },
+ {
+  "word": "by",
+  "start": 64.054,
+  "end": 64.185
+ },
+ {
+  "word": "monsoon",
+  "start": 64.185,
+  "end": 64.641
+ },
+ {
+  "word": "rain",
+  "start": 64.641,
+  "end": 64.901
+ },
+ {
+  "word": "and",
+  "start": 64.901,
+  "end": 65.097
+ },
+ {
+  "word": "Mir",
+  "start": 65.097,
+  "end": 65.292
+ },
+ {
+  "word": "Jafar's",
+  "start": 65.292,
+  "end": 65.748
+ },
+ {
+  "word": "fifteen",
+  "start": 65.748,
+  "end": 66.204
+ },
+ {
+  "word": "thousand",
+  "start": 66.204,
+  "end": 66.725
+ },
+ {
+  "word": "men",
+  "start": 66.725,
+  "end": 66.92
+ },
+ {
+  "word": "simply",
+  "start": 66.92,
+  "end": 67.311
+ },
+ {
+  "word": "watch",
+  "start": 67.311,
+  "end": 67.637
+ },
+ {
+  "word": "At",
+  "start": 67.637,
+  "end": 67.767
+ },
+ {
+  "word": "four",
+  "start": 67.767,
+  "end": 68.028
+ },
+ {
+  "word": "in",
+  "start": 68.028,
+  "end": 68.158
+ },
+ {
+  "word": "the",
+  "start": 68.158,
+  "end": 68.353
+ },
+ {
+  "word": "afternoon",
+  "start": 68.353,
+  "end": 69.314
+ },
+ {
+  "word": "the",
+  "start": 69.314,
+  "end": 69.51
+ },
+ {
+  "word": "Nawab",
+  "start": 69.51,
+  "end": 69.835
+ },
+ {
+  "word": "flees",
+  "start": 69.835,
+  "end": 70.161
+ },
+ {
+  "word": "on",
+  "start": 70.161,
+  "end": 70.291
+ },
+ {
+  "word": "a",
+  "start": 70.291,
+  "end": 70.422
+ },
+ {
+  "word": "camel",
+  "start": 70.422,
+  "end": 70.747
+ },
+ {
+  "word": "By",
+  "start": 70.747,
+  "end": 70.878
+ },
+ {
+  "word": "evening",
+  "start": 70.878,
+  "end": 71.334
+ },
+ {
+  "word": "Mir",
+  "start": 71.334,
+  "end": 71.529
+ },
+ {
+  "word": "Jafar",
+  "start": 71.529,
+  "end": 71.855
+ },
+ {
+  "word": "sits",
+  "start": 71.855,
+  "end": 72.115
+ },
+ {
+  "word": "on",
+  "start": 72.115,
+  "end": 72.67
+ },
+ {
+  "word": "the",
+  "start": 72.67,
+  "end": 72.866
+ },
+ {
+  "word": "masnad",
+  "start": 72.866,
+  "end": 73.257
+ },
+ {
+  "word": "of",
+  "start": 73.257,
+  "end": 73.387
+ },
+ {
+  "word": "Bengal",
+  "start": 73.387,
+  "end": 73.778
+ },
+ {
+  "word": "The",
+  "start": 73.778,
+  "end": 73.973
+ },
+ {
+  "word": "Company",
+  "start": 73.973,
+  "end": 74.429
+ },
+ {
+  "word": "has",
+  "start": 74.429,
+  "end": 74.624
+ },
+ {
+  "word": "not",
+  "start": 74.624,
+  "end": 74.82
+ },
+ {
+  "word": "conquered",
+  "start": 74.82,
+  "end": 75.406
+ },
+ {
+  "word": "Bengal",
+  "start": 75.406,
+  "end": 76.222
+ },
+ {
+  "word": "with",
+  "start": 76.222,
+  "end": 76.482
+ },
+ {
+  "word": "three",
+  "start": 76.482,
+  "end": 76.808
+ },
+ {
+  "word": "thousand",
+  "start": 76.808,
+  "end": 77.329
+ },
+ {
+  "word": "men",
+  "start": 77.329,
+  "end": 77.524
+ },
+ {
+  "word": "It",
+  "start": 77.524,
+  "end": 77.655
+ },
+ {
+  "word": "has",
+  "start": 77.655,
+  "end": 77.85
+ },
+ {
+  "word": "bought",
+  "start": 77.85,
+  "end": 78.241
+ },
+ {
+  "word": "the",
+  "start": 78.241,
+  "end": 78.436
+ },
+ {
+  "word": "province",
+  "start": 78.436,
+  "end": 78.957
+ },
+ {
+  "word": "with",
+  "start": 78.957,
+  "end": 79.618
+ },
+ {
+  "word": "a",
+  "start": 79.618,
+  "end": 79.748
+ },
+ {
+  "word": "banker's",
+  "start": 79.748,
+  "end": 80.269
+ },
+ {
+  "word": "gold",
+  "start": 80.269,
+  "end": 80.53
+ },
+ {
+  "word": "and",
+  "start": 80.53,
+  "end": 80.725
+ },
+ {
+  "word": "a",
+  "start": 80.725,
+  "end": 80.855
+ },
+ {
+  "word": "general's",
+  "start": 80.855,
+  "end": 81.442
+ },
+ {
+  "word": "silence",
+  "start": 81.442,
+  "end": 81.898
+ },
+ {
+  "word": "But",
+  "start": 81.898,
+  "end": 82.093
+ },
+ {
+  "word": "the",
+  "start": 82.093,
+  "end": 82.288
+ },
+ {
+  "word": "battle",
+  "start": 82.288,
+  "end": 82.679
+ },
+ {
+  "word": "is",
+  "start": 82.679,
+  "end": 82.809
+ },
+ {
+  "word": "not",
+  "start": 82.809,
+  "end": 83.38
+ },
+ {
+  "word": "the",
+  "start": 83.38,
+  "end": 83.575
+ },
+ {
+  "word": "end",
+  "start": 83.575,
+  "end": 83.771
+ },
+ {
+  "word": "It",
+  "start": 83.771,
+  "end": 83.901
+ },
+ {
+  "word": "is",
+  "start": 83.901,
+  "end": 84.031
+ },
+ {
+  "word": "the",
+  "start": 84.031,
+  "end": 84.227
+ },
+ {
+  "word": "beginning",
+  "start": 84.227,
+  "end": 85.213
+ },
+ {
+  "word": "Eight",
+  "start": 85.213,
+  "end": 85.539
+ },
+ {
+  "word": "years",
+  "start": 85.539,
+  "end": 85.864
+ },
+ {
+  "word": "later",
+  "start": 85.864,
+  "end": 86.59
+ },
+ {
+  "word": "in",
+  "start": 86.59,
+  "end": 86.72
+ },
+ {
+  "word": "seventeen",
+  "start": 86.72,
+  "end": 87.306
+ },
+ {
+  "word": "sixty-five",
+  "start": 87.306,
+  "end": 87.958
+ },
+ {
+  "word": "the",
+  "start": 87.958,
+  "end": 88.153
+ },
+ {
+  "word": "Company",
+  "start": 88.153,
+  "end": 88.609
+ },
+ {
+  "word": "returns",
+  "start": 88.609,
+  "end": 89.34
+ },
+ {
+  "word": "to",
+  "start": 89.34,
+  "end": 89.47
+ },
+ {
+  "word": "Allahabad",
+  "start": 89.47,
+  "end": 90.056
+ },
+ {
+  "word": "The",
+  "start": 90.056,
+  "end": 90.252
+ },
+ {
+  "word": "Mughal",
+  "start": 90.252,
+  "end": 90.643
+ },
+ {
+  "word": "Emperor",
+  "start": 90.643,
+  "end": 91.499
+ },
+ {
+  "word": "Shah",
+  "start": 91.499,
+  "end": 91.759
+ },
+ {
+  "word": "Alam",
+  "start": 91.759,
+  "end": 92.02
+ },
+ {
+  "word": "fugitive",
+  "start": 92.02,
+  "end": 92.541
+ },
+ {
+  "word": "and",
+  "start": 92.541,
+  "end": 92.736
+ },
+ {
+  "word": "powerless",
+  "start": 92.736,
+  "end": 93.572
+ },
+ {
+  "word": "grants",
+  "start": 93.572,
+  "end": 93.963
+ },
+ {
+  "word": "the",
+  "start": 93.963,
+  "end": 94.158
+ },
+ {
+  "word": "Diwani",
+  "start": 94.158,
+  "end": 94.549
+ },
+ {
+  "word": "of",
+  "start": 94.549,
+  "end": 94.68
+ },
+ {
+  "word": "Bengal",
+  "start": 94.68,
+  "end": 95.07
+ },
+ {
+  "word": "Bihar",
+  "start": 95.07,
+  "end": 95.396
+ },
+ {
+  "word": "and",
+  "start": 95.396,
+  "end": 95.591
+ },
+ {
+  "word": "Orissa",
+  "start": 95.591,
+  "end": 95.982
+ },
+ {
+  "word": "to",
+  "start": 95.982,
+  "end": 96.112
+ },
+ {
+  "word": "the",
+  "start": 96.112,
+  "end": 96.558
+ },
+ {
+  "word": "East",
+  "start": 96.558,
+  "end": 96.818
+ },
+ {
+  "word": "India",
+  "start": 96.818,
+  "end": 97.144
+ },
+ {
+  "word": "Company",
+  "start": 97.144,
+  "end": 97.6
+ },
+ {
+  "word": "The",
+  "start": 97.6,
+  "end": 97.795
+ },
+ {
+  "word": "right",
+  "start": 97.795,
+  "end": 98.121
+ },
+ {
+  "word": "to",
+  "start": 98.121,
+  "end": 98.251
+ },
+ {
+  "word": "collect",
+  "start": 98.251,
+  "end": 98.707
+ },
+ {
+  "word": "revenue",
+  "start": 98.707,
+  "end": 99.563
+ },
+ {
+  "word": "the",
+  "start": 99.563,
+  "end": 99.759
+ },
+ {
+  "word": "Diwani",
+  "start": 99.759,
+  "end": 100.149
+ },
+ {
+  "word": "becomes",
+  "start": 100.149,
+  "end": 100.605
+ },
+ {
+  "word": "the",
+  "start": 100.605,
+  "end": 100.801
+ },
+ {
+  "word": "true",
+  "start": 100.801,
+  "end": 101.061
+ },
+ {
+  "word": "foundation",
+  "start": 101.061,
+  "end": 101.713
+ },
+ {
+  "word": "of",
+  "start": 101.713,
+  "end": 101.843
+ },
+ {
+  "word": "British",
+  "start": 101.843,
+  "end": 102.299
+ },
+ {
+  "word": "rule",
+  "start": 102.299,
+  "end": 102.559
+ },
+ {
+  "word": "Plassey",
+  "start": 102.559,
+  "end": 103.015
+ },
+ {
+  "word": "did",
+  "start": 103.015,
+  "end": 103.211
+ },
+ {
+  "word": "not",
+  "start": 103.211,
+  "end": 103.406
+ },
+ {
+  "word": "conquer",
+  "start": 103.406,
+  "end": 104.312
+ },
+ {
+  "word": "India",
+  "start": 104.312,
+  "end": 104.638
+ },
+ {
+  "word": "It",
+  "start": 104.638,
+  "end": 104.768
+ },
+ {
+  "word": "opened",
+  "start": 104.768,
+  "end": 105.159
+ },
+ {
+  "word": "the",
+  "start": 105.159,
+  "end": 105.354
+ },
+ {
+  "word": "door",
+  "start": 105.354,
+  "end": 106.015
+ },
+ {
+  "word": "The",
+  "start": 106.015,
+  "end": 106.21
+ },
+ {
+  "word": "Diwani",
+  "start": 106.21,
+  "end": 106.601
+ },
+ {
+  "word": "walked",
+  "start": 106.601,
+  "end": 107.367
+ },
+ {
+  "word": "through",
+  "start": 107.367,
+  "end": 107.823
+ },
+ {
+  "word": "it",
+  "start": 107.823,
+  "end": 107.953
+ },
+ {
+  "word": "For",
+  "start": 107.953,
+  "end": 108.148
+ },
+ {
+  "word": "islands",
+  "start": 108.148,
+  "end": 109.004
+ },
+ {
+  "word": "most",
+  "start": 109.004,
+  "end": 109.265
+ },
+ {
+  "word": "of",
+  "start": 109.265,
+  "end": 109.395
+ },
+ {
+  "word": "the",
+  "start": 109.395,
+  "end": 109.59
+ },
+ {
+  "word": "world",
+  "start": 109.59,
+  "end": 109.916
+ },
+ {
+  "word": "could",
+  "start": 109.916,
+  "end": 110.242
+ },
+ {
+  "word": "not",
+  "start": 110.242,
+  "end": 110.437
+ },
+ {
+  "word": "find",
+  "start": 110.437,
+  "end": 110.698
+ },
+ {
+  "word": "on",
+  "start": 110.698,
+  "end": 110.828
+ },
+ {
+  "word": "a",
+  "start": 110.828,
+  "end": 110.958
+ },
+ {
+  "word": "map",
+  "start": 110.958,
+  "end": 111.154
+ },
+ {
+  "word": "men",
+  "start": 111.154,
+  "end": 111.349
+ },
+ {
+  "word": "died",
+  "start": 111.349,
+  "end": 111.61
+ },
+ {
+  "word": "in",
+  "start": 111.61,
+  "end": 111.74
+ },
+ {
+  "word": "their",
+  "start": 111.74,
+  "end": 112.066
+ },
+ {
+  "word": "thousands",
+  "start": 112.066,
+  "end": 112.652
+ },
+ {
+  "word": "For",
+  "start": 112.652,
+  "end": 112.847
+ },
+ {
+  "word": "Bengal",
+  "start": 112.847,
+  "end": 113.613
+ },
+ {
+  "word": "a",
+  "start": 113.613,
+  "end": 113.743
+ },
+ {
+  "word": "counting",
+  "start": 113.743,
+  "end": 114.514
+ },
+ {
+  "word": "house",
+  "start": 114.514,
+  "end": 114.84
+ },
+ {
+  "word": "decided",
+  "start": 114.84,
+  "end": 115.296
+ },
+ {
+  "word": "the",
+  "start": 115.296,
+  "end": 115.491
+ },
+ {
+  "word": "fate",
+  "start": 115.491,
+  "end": 115.752
+ },
+ {
+  "word": "of",
+  "start": 115.752,
+  "end": 115.882
+ },
+ {
+  "word": "millions",
+  "start": 115.882,
+  "end": 116.403
+ },
+ {
+  "word": "The",
+  "start": 116.403,
+  "end": 116.599
+ },
+ {
+  "word": "Battle",
+  "start": 116.599,
+  "end": 117.364
+ },
+ {
+  "word": "of",
+  "start": 117.364,
+  "end": 117.495
+ },
+ {
+  "word": "Plassey",
+  "start": 117.495,
+  "end": 117.951
+ },
+ {
+  "word": "was",
+  "start": 117.951,
+  "end": 118.146
+ },
+ {
+  "word": "not",
+  "start": 118.146,
+  "end": 118.341
+ },
+ {
+  "word": "a",
+  "start": 118.341,
+  "end": 118.472
+ },
+ {
+  "word": "conquest",
+  "start": 118.472,
+  "end": 118.993
+ },
+ {
+  "word": "It",
+  "start": 118.993,
+  "end": 119.123
+ },
+ {
+  "word": "was",
+  "start": 119.123,
+  "end": 119.318
+ },
+ {
+  "word": "a",
+  "start": 119.318,
+  "end": 119.874
+ },
+ {
+  "word": "transaction",
+  "start": 119.874,
+  "end": 120.59
+ },
+ {
+  "word": "And",
+  "start": 120.59,
+  "end": 120.785
+ },
+ {
+  "word": "the",
+  "start": 120.785,
+  "end": 121.356
+ },
+ {
+  "word": "receipt",
+  "start": 121.356,
+  "end": 121.812
+ },
+ {
+  "word": "was",
+  "start": 121.812,
+  "end": 122.007
+ },
+ {
+  "word": "written",
+  "start": 122.007,
+  "end": 122.463
+ },
+ {
+  "word": "in",
+  "start": 122.463,
+  "end": 122.593
+ },
+ {
+  "word": "blood",
+  "start": 122.593,
+  "end": 122.919
+ },
+ {
+  "word": "and",
+  "start": 122.919,
+  "end": 123.114
+ },
+ {
+  "word": "gold",
+  "start": 123.114,
+  "end": 123.375
+ }
+]

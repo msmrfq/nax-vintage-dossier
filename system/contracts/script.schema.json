@@ -1,0 +1,13 @@
+{
+  "$schema": "http://json-schema.org/draft-07/schema#",
+  "title": "Script Output",
+  "type": "object",
+  "required": ["script_md", "script_spoken_txt", "word_count", "target_word_count"],
+  "properties": {
+    "script_md": { "type": "string", "minLength": 10 },
+    "script_spoken_txt": { "type": "string", "minLength": 10 },
+    "word_count": { "type": "integer", "minimum": 1 },
+    "target_word_count": { "type": "integer", "minimum": 1 },
+    "within_tolerance": { "type": "boolean" }
+  }
+}

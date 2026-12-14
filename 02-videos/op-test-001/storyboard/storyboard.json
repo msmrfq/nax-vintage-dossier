@@ -1,0 +1,111 @@
+{
+  "theme": "rajTeak",
+  "main_map_style": "ReliefChart",
+  "opener": "map_drawing",
+  "living_illustrations": [
+    {
+      "scene_type": "monsoon_battlefield",
+      "description": "EIC artillery firing from mango grove, Mir Jafar's idle corps, Clive under umbrella",
+      "niche": "war_origin"
+    }
+  ],
+  "sections": [
+    {
+      "index": 1,
+      "time_start": 0.0,
+      "time_end": 12.0,
+      "duration": 12.0,
+      "words": "The year is 1757. The place is Bengal, the richest province of the Mughal Empire. On June 23rd, near a mango grove by the Bhagirathi River, three thousand men face fifty thousand.",
+      "environment": "map_drawing",
+      "editing_device": 4,
+      "what_moves": "Bhagirathi river animates into view; red/blue force markers appear with troop counts; gold coin animation at Jagat Seths' counting house; MIR JAFAR — HELD POSITION label fades in",
+      "camera_move": "Map drawing itself (device 4: zoom-through)",
+      "sound_cue": "map_drawing, gold_coin"
+    },
+    {
+      "index": 2,
+      "time_start": 12.0,
+      "time_end": 24.0,
+      "duration": 12.0,
+      "words": "On June 23rd, near a mango grove by the Bhagirathi River, three thousand men face fifty thousand. On paper, the result is inevitable. But the battle is decided before the first shot is fired.",
+      "environment": "globe",
+      "editing_device": 4,
+      "what_moves": "Globe zoom from UK to Bengal; multi-scale zoom k=1->12; ink-bleed highlight on Bengal region; leader label 'BENGAL' types on",
+      "camera_move": "Crane reveal to globe, multi-scale zoom (device 4)",
+      "sound_cue": "globe_zoom, ink_bleed, leader_label"
+    },
+    {
+      "index": 3,
+      "time_start": 24.0,
+      "time_end": 36.0,
+      "duration": 12.0,
+      "words": "Robert Clive commands the East India Company's army — eight hundred European soldiers, twenty-one hundred Indian sepoys, and six field guns. Opposing him, the young Nawab Siraj-ud-Daulah leads an army fifty thousand strong, backed by forty French artillerymen and their heavy guns.",
+      "environment": "globe",
+      "editing_device": 2,
+      "what_moves": "Ink-bleed highlight on EIC position (blue) and Nawab position (red); counter roll for troop numbers; French artillery icon pulses",
+      "camera_move": "Crane reveal to operational chart (device 2)",
+      "sound_cue": "ink_bleed, counter_roll, pen"
+    },
+    {
+      "index": 4,
+      "time_start": 36.0,
+      "time_end": 54.0,
+      "duration": 18.0,
+      "words": "The numbers are overwhelming. Yet by sunset, the Nawab's army is in flight, and a new Nawab sits on the throne of Bengal. The battle is not won by courage or tactics. It is won in a counting house in Calcutta, where the Jagat Seth banking house agrees to pay one crore rupees to the Company in exchange for a new Nawab.",
+      "environment": "document",
+      "editing_device": 13,
+      "what_moves": "Counting house document draws itself; gold coin animation; Jagat Seth ledger entries type out; red ink circles the amount '1 CRORE'",
+      "camera_move": "Rack focus on document (device 13)",
+      "sound_cue": "document_draw, gold_coin, typewriter, ink"
+    },
+    {
+      "index": 5,
+      "time_start": 54.0,
+      "time_end": 72.0,
+      "duration": 18.0,
+      "words": "It is won in the tent of Mir Jafar, the Nawab's commander, who agrees to hold his fifteen thousand men in place while the battle turns. It is won when the French artillery falls silent — their powder dampened by monsoon rain — and Mir Jafar's fifteen thousand men simply watch.",
+      "environment": "living_illustration",
+      "editing_device": 3,
+      "what_moves": "Living illustration: Mir Jafar's tent interior; map on table; officer points to map; rain on tent canvas; French artillery position shown silent; Mir Jafar's corps (grey) stationary behind mound",
+      "camera_move": "Whip pan into living illustration (device 3)",
+      "sound_cue": "rain, tent_flap, pen, ink"
+    },
+    {
+      "index": 5,
+      "time_start": 72.0,
+      "time_end": 90.0,
+      "duration": 18.0,
+      "words": "At four in the afternoon, the Nawab flees on a camel. By evening, Mir Jafar sits on the masnad of Bengal. The Company has not conquered Bengal with three thousand men. It has bought the province with a banker's gold and a general's silence.",
+      "environment": "living_illustration",
+      "editing_device": 6,
+      "what_moves": "Living illustration: Nawab fleeing on camel (dust trail); cut to Mir Jafar on masnad; gold coin and document on table; red ink stamp 'NAWAB MIR JAFAR'",
+      "camera_move": "Follow-cam on camel (device 5) -> crash zoom on stamp (device 6)",
+      "sound_cue": "camel_hooves, stamp, gold_coin"
+    },
+    {
+      "index": 6,
+      "time_start": 90.0,
+      "time_end": 114.0,
+      "duration": 24.0,
+      "words": "But the battle is not the end. It is the beginning. Eight years later, in 1765, the Company returns to Allahabad. The Mughal Emperor Shah Alam, fugitive and powerless, grants the Diwani of Bengal, Bihar, and Orissa to the East India Company. The right to collect revenue — the Diwani — becomes the true foundation of British rule. Plassey did not conquer India. It opened the door. The Diwani walked through it.",
+      "environment": "document",
+      "editing_device": 13,
+      "what_moves": "Treaty of Allahabad document draws itself; Diwani map of Bengal/Bihar/Orissa shades in EIC red; Emperor Shah Alam portrait; gold pen signs; map zoom to Diwani Bengal",
+      "camera_move": "Crane reveal on document (device 2) -> map zoom (device 4)",
+      "sound_cue": "document_draw, pen, map_zoom, gold_coin"
+    },
+    {
+      "index": 8,
+      "time_start": 114.0,
+      "time_end": 138.0,
+      "duration": 24.0,
+      "words": "For islands most of the world could not find on a map, men died in their thousands. For Bengal, a counting house decided the fate of millions. The Battle of Plassey was not a conquest. It was a transaction. And the receipt was written in blood and gold.",
+      "environment": "globe",
+      "editing_device": 15,
+      "what_moves": "Globe pulls back to show India; red pen circles Bengal; lamp dims; final fade to black",
+      "camera_move": "Big crane pull-back ending with lamp dim (device 15)",
+      "sound_cue": "pen, lamp_dim"
+    }
+  ],
+  "recording_instructions": "Read script_spoken.txt EXACTLY (any voice/TTS tool or own voice), calm serious documentary narrator, steady pace ~150 words/min, short breath between sentences; numbers as written there; no music, no SFX under the voice. Export mp3 or wav. One file best; if split, name them vo_01.mp3, vo_02.mp3... in order."
+}

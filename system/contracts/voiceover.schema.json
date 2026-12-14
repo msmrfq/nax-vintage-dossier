@@ -1,0 +1,21 @@
+{
+  "$schema": "http://json-schema.org/draft-07/schema#",
+  "title": "Voiceover Metadata",
+  "type": "object",
+  "required": ["source", "duration_seconds", "word_count", "wpm", "trimmed_path", "words_json_path", "cuts_json_path"],
+  "properties": {
+    "source": { "type": "string", "enum": ["user_recording", "tts"] },
+    "tts_provider": { "type": "string" },
+    "tts_voice": { "type": "string" },
+    "original_duration_seconds": { "type": "number" },
+    "duration_seconds": { "type": "number" },
+    "word_count": { "type": "integer" },
+    "wpm": { "type": "number" },
+    "trimmed_path": { "type": "string" },
+    "words_json_path": { "type": "string" },
+    "cuts_json_path": { "type": "string" },
+    "alignment_unknown_words": { "type": "array", "items": { "type": "string" } },
+    "alignment_mismatches": { "type": "array", "items": { "type": "string" } },
+    "quality_notes": { "type": "string" }
+  }
+}

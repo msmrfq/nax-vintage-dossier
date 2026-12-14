@@ -1,0 +1,114 @@
+{
+  "$schema": "http://json-schema.org/draft-07/schema#",
+  "$id": "render_config.schema.json",
+  "title": "Shared Render Configuration (RenderConfig)",
+  "description": "Environment and engine defaults. Contains NO job metadata. Mute is a policy default that RenderJob overrides may change; it is deliberately NOT a const so output policy stays with the job.",
+  "type": "object",
+  "required": [
+    "profile",
+    "resolution",
+    "fps",
+    "concurrency",
+    "quality",
+    "chunk_seconds",
+    "audio_sample_rate"
+  ],
+  "properties": {
+    "profile": {
+      "type": "string",
+      "enum": ["local-standard", "local-1080p", "ci-standard"]
+    },
+    "resolution": {
+      "type": "object",
+      "required": ["width", "height"],
+      "properties": {
+        "width": {
+          "type": "integer",
+          "enum": [1280, 1920]
+        },
+        "height": {
+          "type": "integer",
+          "enum": [720, 1080]
+        }
+      },
+      "additionalProperties": false
+    },
+    "fps": {
+      "type": "integer",
+      "const": 30
+    },
+    "concurrency": {
+      "type": "integer",
+      "minimum": 1,
+      "maximum": 8
+    },
+    "quality": {
+      "type": "object",
+      "required": ["crf", "preview_crf", "master_crf", "share_crf"],
+      "properties": {
+        "crf": {
+          "type": "integer",
+          "minimum": 15,
+          "maximum": 28,
+          "description": "Resolved CRF: explicit override > quality tier > profile default"
+        },
+        "preview_crf": {
+          "type": "integer",
+          "minimum": 15,
+          "maximum": 28
+        },
+        "master_crf": {
+          "type": "integer",
+          "minimum": 15,
+          "maximum": 28
+        },
+        "share_crf": {
+          "type": "integer",
+          "minimum": 15,
+          "maximum": 28
+        }
+      },
+      "additionalProperties": false
+    },
+    "muted": {
+      "type": "boolean",
+      "description": "Default mute policy (not a const). RenderJob overrides may change it. Absent means unmuted-default is unspecified and resolution must supply true for video renders."
+    },
+    "chunk_seconds": {
+      "type": "integer",
+      "minimum": 30,
+      "maximum": 300
+    },
+    "audio_sample_rate": {
+      "type": "integer",
+      "const": 48000
+    },
+    "scale": {
+      "type": "number",
+      "minimum": 0.25,
+      "maximum": 1.0,
+      "description": "Uniform scale factor from intrinsic composition dimensions. Computed from resolution/composition when absent."
+    },
+    "composition_width": {
+      "type": "integer",
+      "minimum": 2,
+      "description": "Intrinsic composition width (Remotion). Default 1920 when absent."
+    },
+    "composition_height": {
+      "type": "integer",
+      "minimum": 2,
+      "description": "Intrinsic composition height (Remotion). Default 1080 when absent."
+    },
+    "log_level": {
+      "type": "string",
+      "enum": ["verbose", "info", "warn", "error"],
+      "description": "Remotion CLI log level."
+    },
+    "quality_tier": {
+      "type": "string",
+      "enum": ["preview", "master", "share"],
+      "description": "Named quality tier label for the resolved CRF."
+    }
+  },
+  "additionalProperties": false
+}

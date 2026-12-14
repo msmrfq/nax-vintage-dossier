@@ -1,0 +1,63 @@
+{
+  "$schema": "http://json-schema.org/draft-07/schema#",
+  "title": "Research Output",
+  "type": "object",
+  "required": ["summary", "timeline", "key_people", "places", "numbers", "disputed_points", "sources"],
+  "properties": {
+    "summary": { "type": "string", "minLength": 50 },
+    "timeline": {
+      "type": "array",
+      "items": {
+        "type": "object",
+        "required": ["date", "event", "place", "lon", "lat"],
+        "properties": {
+          "date": { "type": "string" },
+          "event": { "type": "string" },
+          "place": { "type": "string" },
+          "lon": { "type": "number" },
+          "lat": { "type": "number" }
+        }
+      }
+    },
+    "key_people": {
+      "type": "array",
+      "items": {
+        "type": "object",
+        "required": ["name", "role", "side"],
+        "properties": {
+          "name": { "type": "string" },
+          "role": { "type": "string" },
+          "side": { "type": "string" }
+        }
+      }
+    },
+    "places": { "type": "array", "items": { "type": "string" } },
+    "numbers": {
+      "type": "array",
+      "items": {
+        "type": "object",
+        "required": ["claim", "value", "source", "confidence"],
+        "properties": {
+          "claim": { "type": "string" },
+          "value": { "type": ["string", "number"] },
+          "source": { "type": "string", "format": "uri" },
+          "confidence": { "type": "string", "enum": ["confirmed", "commonly_cited", "disputed", "estimate"] }
+        }
+      }
+    },
+    "disputed_points": {
+      "type": "array",
+      "items": {
+        "type": "object",
+        "required": ["point", "version_a", "version_b", "sources"],
+        "properties": {
+          "point": { "type": "string" },
+          "version_a": { "type": "string" },
+          "version_b": { "type": "string" },
+          "sources": { "type": "array", "items": { "type": "string", "format": "uri" } }
+        }
+      }
+    },
+    "sources": { "type": "array", "items": { "type": "string", "format": "uri" } }
+  }
+}

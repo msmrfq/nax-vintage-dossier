@@ -1,0 +1,11 @@
+The year is 1757. The place is Bengal, the richest province of the Mughal Empire. On June 23rd, near a mango grove by the Bhagirathi River, three thousand men face fifty thousand. On paper, the result is inevitable. But the battle is decided before the first shot is fired.
+
+Robert Clive commands the East India Company's army — eight hundred European soldiers, twenty-one hundred Indian sepoys, and six field guns. Opposing him, the young Nawab Siraj-ud-Daulah leads an army fifty thousand strong, backed by forty French artillerymen and their heavy guns. The numbers are overwhelming. Yet by sunset, the Nawab's army is in flight, and a new Nawab sits on the throne of Bengal.
+
+The battle is not won by courage or tactics. It is won in a counting house in Calcutta, where the Jagat Seth banking house agrees to pay one crore rupees to the Company in exchange for a new Nawab. It is won in the tent of Mir Jafar, the Nawab's commander, who agrees to hold his fifteen thousand men in place while the battle turns. It is won when the French artillery falls silent — their powder dampened by monsoon rain — and Mir Jafar's fifteen thousand men simply watch.
+
+At four in the afternoon, the Nawab flees on a camel. By evening, Mir Jafar sits on the masnad of Bengal. The Company has not conquered Bengal with three thousand men. It has bought the province with a banker's gold and a general's silence.
+
+But the battle is not the end. It is the beginning. Eight years later, in 1765, the Company returns to Allahabad. The Mughal Emperor Shah Alam, fugitive and powerless, grants the Diwani of Bengal, Bihar, and Orissa to the East India Company. The right to collect revenue — the Diwani — becomes the true foundation of British rule. Plassey did not conquer India. It opened the door. The Diwani walked through it.
+
+For islands most of the world could not find on a map, men died in their thousands. For Bengal, a counting house decided the fate of millions. The Battle of Plassey was not a conquest. It was a transaction. And the receipt was written in blood and gold.

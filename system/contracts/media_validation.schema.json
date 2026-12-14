@@ -1,0 +1,65 @@
+{
+  "$schema": "http://json-schema.org/draft-07/schema#",
+  "$id": "media_validation.schema.json",
+  "title": "Media Validation Contract",
+  "description": "Structured result of validating one media file (video, audio, or muxed container) against expected parameters. Frame-based tolerances only; second-based thresholds are not permitted as decision boundaries.",
+  "type": "object",
+  "required": [
+    "media_type",
+    "path",
+    "valid",
+    "checks",
+    "validated_at"
+  ],
+  "properties": {
+    "media_type": {
+      "type": "string",
+      "enum": ["video", "audio", "container"]
+    },
+    "path": {
+      "type": "string",
+      "minLength": 1
+    },
+    "valid": {
+      "type": "boolean",
+      "description": "True only if every required check passed."
+    },
+    "checks": {
+      "type": "array",
+      "items": {
+        "type": "object",
+        "required": ["check_id", "passed"],
+        "properties": {
+          "check_id": {
+            "type": "string",
+            "minLength": 1,
+            "description": "Stable identifier, e.g. 'video_stream_present', 'resolution', 'fps', 'frame_count', 'duration_frames', 'audio_stream_present', 'sample_rate', 'container_streams'."
+          },
+          "passed": {
+            "type": "boolean"
+          },
+          "expected": {
+            "description": "Expected value (JSON-serializable)."
+          },
+          "actual": {
+            "description": "Observed value (JSON-serializable)."
+          },
+          "message": {
+            "type": "string",
+            "description": "Human-readable failure detail when passed=false."
+          }
+        },
+        "additionalProperties": false
+      }
+    },
+    "probe": {
+      "type": "object",
+      "description": "Raw ffprobe JSON snapshot used for the decision (evidence)."
+    },
+    "validated_at": {
+      "type": "string",
+      "format": "date-time"
+    }
+  },
+  "additionalProperties": false
+}

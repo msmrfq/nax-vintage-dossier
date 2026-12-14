@@ -1,0 +1,72 @@
+{
+  "$schema": "http://json-schema.org/draft-07/schema#",
+  "title": "Timeline (Production Plan)",
+  "type": "object",
+  "required": ["duration", "ev", "flips", "sfx"],
+  "properties": {
+    "duration": { "type": "number", "minimum": 0.1 },
+    "ev": {
+      "type": "object",
+      "patternProperties": {
+        "^[A-Za-z_][A-Za-z0-9_]*$": {
+          "oneOf": [
+            {
+              "type": "object",
+              "required": ["kind", "t", "cps", "text"],
+              "properties": {
+                "kind": { "type": "string", "enum": ["type"] },
+                "t": { "type": "number", "minimum": 0 },
+                "cps": { "type": "number", "minimum": 1 },
+                "text": { "type": "string" }
+              },
+              "additionalProperties": false
+            },
+            {
+              "type": "object",
+              "required": ["kind", "t", "t2", "from", "to"],
+              "properties": {
+                "kind": { "type": "string", "enum": ["roll"] },
+                "t": { "type": "number", "minimum": 0 },
+                "t2": { "type": "number", "minimum": 0 },
+                "from": { "type": "number" },
+                "to": { "type": "number" }
+              },
+              "additionalProperties": false
+            }
+          ]
+        }
+      }
+    },
+    "flips": {
+      "type": "object",
+      "patternProperties": {
+        "^(month|day|y[1-4]|ff)$": {
+          "type": "object",
+          "properties": {
+            "init": { "type": "string" },
+            "land": { "type": "string" },
+            "t": { "type": "number" },
+            "spins": { "type": "integer", "minimum": 1 },
+            "step": { "type": "number", "minimum": 0.01 },
+            "t0": { "type": "number" },
+            "t1": { "type": "number" }
+          }
+        }
+      }
+    },
+    "sfx": {
+      "type": "array",
+      "items": {
+        "type": "object",
+        "required": ["name", "t", "gain"],
+        "properties": {
+          "name": { "type": "string" },
+          "t": { "type": "number", "minimum": 0 },
+          "gain": { "type": "number" },
+          "loop": { "type": "boolean", "default": false },
+          "diegetic": { "type": "boolean", "default": false }
+        }
+      }
+    }
+  }
+}

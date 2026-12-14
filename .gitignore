@@ -1,0 +1,55 @@
+# ---------------------------------------------------------------------------
+# Vintage Dossier PRO — ignore rules
+#
+# Generated artifacts, dependencies and caches stay out of git.
+# Source assets (00-setup/engine/public/, 01-assets/, *.tsx, *.json, *.py)
+# stay IN git — do not blanket-ignore media extensions.
+# ---------------------------------------------------------------------------
+
+# --- Obsidian: per-user workspace UI state (vault Markdown stays tracked) ---
+.obsidian-vault/.obsidian/workspace.json
+.obsidian-vault/.obsidian/workspace-mobile.json
+
+# --- Windows reserved device name -------------------------------------------
+# "NUL" is a reserved DOS device name: Win32 APIs resolve NUL.mp4 to the NUL
+# device instead of the file, so git cannot lstat or index it. The file is kept
+# on disk deliberately and must never be staged. Same for the short-lived
+# "NULA.mp4" workaround name, so neither can slip in if renamed again.
+# Do not "fix" this by deleting the file — rename it if it must be opened.
+NUL.mp4
+NULA.mp4
+
+# --- Node dependencies ---
+00-setup/engine/node_modules/
+
+# --- Generated render output ---
+00-setup/engine/out/
+99-exports/
+
+# --- Generated per-project media (render stems, mixes, final cuts) ----------
+# Recursive (**) because stems/mixes are nested (e.g. <project>/mix/stems/).
+# Voice recordings are deliberately NOT ignored: they are irreplaceable source.
+02-videos/**/stems/
+02-videos/**/mix.wav
+02-videos/**/*_final.mp4
+02-videos/**/*_final_share.mp4
+02-videos/**/*_muted.mp4
+
+# --- Python ---
+__pycache__/
+*.py[cod]
+
+# --- Tooling indexes / caches ---
+.codegraph/
+
+# --- Local service secrets and runtime logs --------------------------------
+# git-monitor.env holds GIT_MONITOR_TOKEN and git-monitor.log prints it in the
+# LAN URLs. Neither may ever reach the remote. Provide your own .env locally.
+git-monitor/git-monitor.env
+git-monitor/git-monitor.log
+*.log
+
+# --- OS / editor noise ---
+Thumbs.db
+Desktop.ini
+.DS_Store
