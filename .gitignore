@@ -17,19 +17,35 @@
 # "NULA.mp4" workaround name, so neither can slip in if renamed again.
 # Do not "fix" this by deleting the file — rename it if it must be opened.
 NUL.mp4
-NULA.mp4
+
+# --- Empty-folder preservation ----------------------------------------------
+# Git cannot store empty directories, so ignoring a folder outright would leave
+# a fresh clone without out/, 99-exports/ or stems/ and the pipeline would have
+# nowhere to write. Every ignored folder below therefore ships a 0-byte `.keep`
+# (the convention already used by 01-assets/maps/.keep and 99-exports/.keep).
+#
+# `dir/*` is used instead of `dir/` deliberately: git cannot re-include a file
+# whose PARENT directory is excluded, so the negation rules would be dead code
+# under `dir/`. `dir/*` still excludes every child, including subdirectories.
 
 # --- Node dependencies ---
-00-setup/engine/node_modules/
+# Contents ignored, folder tracked. Note: `npm ci` deletes node_modules
+# wholesale, so it will also delete this .keep and git will report one deleted
+# file. Harmless — `git checkout -- 00-setup/engine/node_modules/.keep` restores it.
+00-setup/engine/node_modules/*
+!00-setup/engine/node_modules/.keep
 
 # --- Generated render output ---
-00-setup/engine/out/
-99-exports/
+00-setup/engine/out/*
+!00-setup/engine/out/.keep
+99-exports/*
+!99-exports/.keep
 
 # --- Generated per-project media (render stems, mixes, final cuts) ----------
 # Recursive (**) because stems/mixes are nested (e.g. <project>/mix/stems/).
 # Voice recordings are deliberately NOT ignored: they are irreplaceable source.
-02-videos/**/stems/
+02-videos/**/stems/*
+!02-videos/**/stems/.keep
 02-videos/**/mix.wav
 02-videos/**/*_final.mp4
 02-videos/**/*_final_share.mp4
